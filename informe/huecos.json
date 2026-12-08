@@ -5,12 +5,12 @@
   "cnae": "3519",
   "sistema": "generacion",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 159,
   "esp_curada": 0,
   "extr_planta": 0,
   "extr": 0,
-  "total": 0,
-  "semaforo": "sin_datos"
+  "total": 159,
+  "semaforo": "cubierto"
  },
  {
   "id": "gen_eolica",
@@ -18,12 +18,12 @@
   "cnae": "3511",
   "sistema": "generacion",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 39,
   "esp_curada": 0,
   "extr_planta": 0,
   "extr": 0,
-  "total": 0,
-  "semaforo": "sin_datos"
+  "total": 39,
+  "semaforo": "cubierto"
  },
  {
   "id": "gen_ccgt",
@@ -57,12 +57,12 @@
   "cnae": "3511",
   "sistema": "generacion",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 2,
   "esp_curada": 0,
   "extr_planta": 0,
   "extr": 0,
-  "total": 0,
-  "semaforo": "sin_datos"
+  "total": 2,
+  "semaforo": "cubierto"
  },
  {
   "id": "gen_cogen",
@@ -70,12 +70,12 @@
   "cnae": "3511",
   "sistema": "generacion",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 69,
   "esp_curada": 0,
   "extr_planta": 0,
   "extr": 0,
-  "total": 0,
-  "semaforo": "sin_datos"
+  "total": 69,
+  "semaforo": "cubierto"
  },
  {
   "id": "gen_bess",

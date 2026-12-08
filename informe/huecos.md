@@ -7,12 +7,12 @@ Semáforo: cubierto (española verificada) · capacidad_local (filial/planta ext
 ## Generación eléctrica
 | Segmento | CNAE | Esp.verif | Esp.cur | Extr.planta | Total | Semáforo |
 |---|---|---|---|---|---|---|
-| Solar FV | 3519 | 0 | 0 | 0 | 0 | sin_datos |
-| Eólica | 3511 | 0 | 0 | 0 | 0 | sin_datos |
+| Solar FV | 3519 | 159 | 0 | 0 | 159 | cubierto |
+| Eólica | 3511 | 39 | 0 | 0 | 39 | cubierto |
 | Ciclo combinado / gas | 3511 | 0 | 0 | 0 | 0 | sin_datos |
 | Nuclear | 3511 | 0 | 0 | 0 | 0 | sin_datos |
-| Hidráulica | 3511 | 0 | 0 | 0 | 0 | sin_datos |
-| Cogeneración / biomasa | 3511 | 0 | 0 | 0 | 0 | sin_datos |
+| Hidráulica | 3511 | 2 | 0 | 0 | 2 | cubierto |
+| Cogeneración / biomasa | 3511 | 69 | 0 | 0 | 69 | cubierto |
 | Almacenamiento / baterías | 2720 | 0 | 0 | 0 | 0 | sin_datos |
 | Promotores / IPP | 3511 | 269 | 10 | 1 | 280 | cubierto |
 
@@ -114,13 +114,9 @@ Semáforo: cubierto (española verificada) · capacidad_local (filial/planta ext
 | Packaging / test | 2611 | 0 | 0 | 0 | 3 | dependencia_exterior |
 | EDA / software | 6201 | 0 | 0 | 0 | 3 | dependencia_exterior |
 
-## Dónde nos falta (47 segmentos)
-- **Solar FV** (Generación eléctrica) → sin_datos
-- **Eólica** (Generación eléctrica) → sin_datos
+## Dónde nos falta (43 segmentos)
 - **Ciclo combinado / gas** (Generación eléctrica) → sin_datos
 - **Nuclear** (Generación eléctrica) → sin_datos
-- **Hidráulica** (Generación eléctrica) → sin_datos
-- **Cogeneración / biomasa** (Generación eléctrica) → sin_datos
 - **Almacenamiento / baterías** (Generación eléctrica) → sin_datos
 - **Subestaciones / transformación** (Transporte y red) → sin_datos
 - **Cable / conductores** (Transporte y red) → sin_datos
