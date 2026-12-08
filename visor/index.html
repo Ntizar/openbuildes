@@ -1,108 +1,155 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-nz-theme="light" data-nz-marca="ntizar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenBuildES · mapa abierto de capacidades</title>
-<style>
-:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
---cubierto:#238636;--parcial:#9e6a03;--local:#1f6feb;--hueco:#da3633;--sindatos:#484f58;--depend:#8957e5;}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{padding:22px 26px;border-bottom:1px solid var(--border)}
-h1{margin:0;font-size:22px}h1 span{color:var(--accent)}
-.sub{color:var(--muted);font-size:13px;margin-top:4px}
-.wrap{padding:20px 26px;max-width:1280px;margin:0 auto}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.badge{padding:4px 11px;border-radius:20px;font-size:12.5px;font-weight:600;color:#fff}
-.b-cubierto{background:var(--cubierto)}.b-parcial{background:var(--parcial)}.b-capacidad_local{background:var(--local)}
-.b-hueco{background:var(--hueco)}.b-sin_datos{background:var(--sindatos)}.b-dependencia_exterior{background:var(--depend)}
-.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-input,select{background:var(--card);border:1px solid var(--border);color:var(--fg);padding:8px 12px;border-radius:8px;font-size:14px}
-input{flex:1;min-width:220px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.sys{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
-.sys h3{margin:0 0 10px;font-size:15px;display:flex;justify-content:space-between}
-.sys h3 small{color:var(--muted);font-weight:400}
-.seg{display:flex;align-items:center;gap:8px;padding:5px 7px;border-radius:7px;cursor:pointer;font-size:13px}
-.seg:hover{background:#21262d}
-.dot{width:10px;height:10px;border-radius:50%;flex:none}
-.d-cubierto{background:var(--cubierto)}.d-parcial{background:var(--parcial)}.d-capacidad_local{background:var(--local)}
-.d-hueco{background:var(--hueco)}.d-sin_datos{background:var(--sindatos)}.d-dependencia_exterior{background:var(--depend)}
-.seg .nm{flex:1}.seg .ct{color:var(--muted);font-size:11.5px}
-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
-th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border)}
-th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--bg)}
-tr:hover td{background:#161b22}
-.tag{font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted)}
-.tag.v{color:#3fb950;border-color:#238636}.tag.es{color:#58a6ff;border-color:#1f6feb}
-.panel{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-top:20px}
-.panel h2{margin:0 0 10px;font-size:16px}
-.hueco-item{padding:4px 0;font-size:13px;border-bottom:1px solid #21262d}
-footer{color:var(--muted);font-size:12px;padding:20px 26px;border-top:1px solid var(--border);margin-top:24px}
-a{color:var(--accent)}
-.count{color:var(--muted);font-size:13px;margin:8px 0}
-@media(max-width:640px){.wrap{padding:14px}}
-</style>
+<title>OpenBuildES · mapa abierto de capacidades industriales de España</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p1-layout.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p2-navigation.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p3-typography.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p4-actions.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p5-forms.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p6-feedback.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p7-overlays.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p8-data.css">
+<style>dialog.nz-modal{visibility:visible}</style>
 </head>
-<body>
-<header>
-<h1>Open<span>Build</span>ES · mapa abierto de capacidades</h1>
-<div class="sub">¿Qué empresas españolas hay para construir un país — y qué nos falta? · v0.1 · réplica abierta del mapa de la cadena de suministro de datacenters de IA (9 sistemas) + capa chip transversal</div>
-</header>
-<div class="wrap">
-<div class="badges" id="badges"></div>
-<div class="controls">
-<input id="q" placeholder="Buscar empresa, segmento o CNAE…">
-<select id="fsys"><option value="">Todos los sistemas</option></select>
-<select id="fsem"><option value="">Todos los semáforos</option><option>cubierto</option><option>parcial</option><option>capacidad_local</option><option>hueco</option><option>sin_datos</option><option>dependencia_exterior</option></select>
-</div>
-<div class="count" id="count"></div>
-<div class="grid" id="grid"></div>
-<div class="panel"><h2>Tabla de empresas</h2><div style="overflow:auto;max-height:460px"><table id="tbl"><thead><tr><th>Empresa</th><th>Segmento</th><th>Sistema</th><th>Origen</th><th>Verif.</th><th>Fuente</th></tr></thead><tbody></tbody></table></div></div>
-<div class="panel"><h2 id="huecos-t">Dónde nos falta</h2><div id="huecos"></div></div>
-</div>
-<footer>
-<strong>Cómo se lee:</strong> cubierto = empresa española verificada en fuente pública · parcial = española de curaduría pendiente de verificar · capacidad_local = filial/planta extranjera con producción en España · hueco = solo extranjeras sin planta · sin_datos = segmento aún no curado (NO es hueco confirmado) · dependencia_exterior = dependencia estructural (litografía, fab, GPU, EDA, obleas, packaging).<br>
-<strong>Fuentes:</strong> SpainDC (socios públicos), PERTE Chip / IPCEI / SETT / AMETIC (mintur.gob.es, planderecupeacion.gob.es), REE esios vía OpenInfraES, curaduría de conocimiento público. Código MIT · datos CC-BY 4.0 con atribución por fuente.<br>
-<strong>Límites v0.1:</strong> 70 de ~132 segmentos; el censo completo de empresas españolas no es open data (DIRCE sin microdatos, Registro Mercantil de pago). Esto es un mapa de capacidades curado, no un censo. Hermano de <a href="https://github.com/Ntizar/OpenInfraES">OpenInfraES</a> (activos físicos ↔ empresas).
+<body class="nz">
+<nav class="nz-navbar">
+  <a class="nz-navbar__brand" href="#top">OpenBuildES</a>
+  <div class="nz-navbar__links">
+    <a class="nz-navbar__link" href="#mapa">Mapa</a>
+    <a class="nz-navbar__link" href="#empresas">Empresas</a>
+    <a class="nz-navbar__link" href="#huecos">Huecos</a>
+    <a class="nz-navbar__link" href="https://github.com/Ntizar/openbuildes" target="_blank" rel="noopener">Repo</a>
+    <span class="nz-badge nz-badge--neutral">v0.1</span>
+  </div>
+</nav>
+
+<main class="nz-container nz-container--app" id="top">
+  <header class="nz-stack nz-stack--sm">
+    <h1 class="nz-h1">Mapa abierto de capacidades industriales de España</h1>
+    <p class="nz-lead">¿Qué empresas españolas hay para construir un país — y qué nos falta para componentes clave de chips, infraestructuras y data centers? Réplica abierta del mapa de la cadena de suministro de datacenters de IA (9 sistemas) + capa chip transversal.</p>
+  </header>
+
+  <section class="nz-dash-grid" id="kpis" aria-label="Resumen"></section>
+
+  <section class="nz-cluster" id="controles">
+    <div class="nz-field">
+      <label class="nz-field__label" for="q">Buscar</label>
+      <input class="nz-input" id="q" type="search" placeholder="Empresa, qué aporta, segmento o CNAE…">
+    </div>
+    <div class="nz-field">
+      <label class="nz-field__label" for="fsys">Sistema</label>
+      <select class="nz-select" id="fsys"><option value="">Todos</option></select>
+    </div>
+    <div class="nz-field">
+      <label class="nz-field__label" for="fsem">Estado</label>
+      <select class="nz-select" id="fsem"><option value="">Todos</option></select>
+    </div>
+  </section>
+  <p class="nz-text--muted" id="count" role="status"></p>
+
+  <section id="mapa" class="nz-stack nz-stack--sm">
+    <h2 class="nz-h2">Los 10 sistemas · 70 segmentos</h2>
+    <div class="nz-dash-grid" id="grid"></div>
+  </section>
+
+  <section id="empresas" class="nz-stack nz-stack--sm">
+    <h2 class="nz-h2">Empresas y qué aporta cada una</h2>
+    <div id="tabla-estado"></div>
+    <div class="nz-table-wrap nz-table-wrap--apilable" style="max-height:34rem;overflow:auto">
+      <table class="nz-table nz-table--apilable nz-table--striped" id="tbl">
+        <thead><tr><th>Empresa</th><th>Qué aporta</th><th>Segmento</th><th>Origen</th><th>Verif.</th><th>Web</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="huecos" class="nz-article nz-stack nz-stack--sm">
+    <h2 class="nz-h2" id="huecos-t">Dónde nos falta</h2>
+    <p class="nz-text--muted">hueco = solo extranjeras sin planta · sin_datos = segmento aún no curado (no es hueco confirmado) · dependencia_exterior = estructural (litografía, fab, GPU, EDA, obleas, packaging).</p>
+    <div class="nz-stack nz-stack--2xs" id="huecos-list"></div>
+  </section>
+</main>
+
+<dialog class="nz-modal" id="detalle">
+  <div class="nz-stack nz-stack--sm" id="detalle-body"></div>
+</dialog>
+
+<footer class="nz-footer">
+  <p class="nz-text--muted"><strong>Fuentes:</strong> SpainDC (socios públicos) · PERTE Chip / IPCEI ME-TC / SETT / AMETIC (mintur.gob.es, planderecupeacion.gob.es, ametic.es, octsi.es) · REE esios vía OpenInfraES · curaduría de conocimiento público. Código MIT · datos CC-BY 4.0 con atribución por fuente.</p>
+  <p class="nz-text--muted"><strong>Límites v0.1:</strong> 70 de ~132 segmentos · 423 empresas · el censo completo de empresas españolas no es open data (DIRCE sin microdatos, Registro Mercantil de pago). Mapa de capacidades curado, no un censo. Hermano de <a class="nz-link" href="https://github.com/Ntizar/OpenInfraES">OpenInfraES</a> (activos físicos ↔ empresas).</p>
+  <p>Hecho con ❤️ por David Antizar</p>
 </footer>
+
 <script>
-const SEM=["cubierto","parcial","capacidad_local","hueco","sin_datos","dependencia_exterior"];
-const SEML={cubierto:"Cubierto",parcial:"Parcial",capacidad_local:"Capacidad local",hueco:"Hueco",sin_datos:"Sin datos",dependencia_exterior:"Dependencia exterior"};
-let D=null;
-fetch("datos.json").then(r=>r.json()).then(d=>{D=d;init()}).catch(e=>{document.getElementById("count").textContent="No se pudo cargar datos.json ("+e+"). Sirve esta carpeta por HTTP.";});
+const SEM=[["cubierto","success","Cubierto"],["parcial","warning","Parcial"],["capacidad_local","info","Capacidad local"],["hueco","danger","Hueco"],["sin_datos","neutral","Sin datos"],["dependencia_exterior","accent","Dependencia exterior"]];
+const TONE=Object.fromEntries(SEM.map(s=>[s[0],s[1]])), LBL=Object.fromEntries(SEM.map(s=>[s[0],s[2]]));
+const BADGE={cubierto:"nz-badge nz-badge--success",parcial:"nz-badge nz-badge--warning",capacidad_local:"nz-badge nz-badge--info",hueco:"nz-badge nz-badge--danger",sin_datos:"nz-badge nz-badge--neutral",dependencia_exterior:"nz-badge nz-badge--accent"};
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D=null,selSeg="";
+const $=id=>document.getElementById(id);
+$("tabla-estado").innerHTML='<div class="nz-cluster"><span class="nz-spinner"></span><span class="nz-text--muted">Cargando datos…</span></div>';
+fetch("datos.json").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(d=>{D=d;init()}).catch(e=>{
+  $("tabla-estado").innerHTML='<div class="nz-alert nz-alert--danger"><div class="nz-alert__body"><div class="nz-alert__title">No se pudieron cargar los datos</div><div class="nz-alert__msg">'+esc(e.message)+'. Sirve esta carpeta por HTTP.</div></div></div>';
+});
 function init(){
- const sist=D.sistemas, segs=D.segmentos, emp=D.empresas;
- const cnt={};SEM.forEach(s=>cnt[s]=0);segs.forEach(s=>cnt[s.semaforo]++);
- document.getElementById("badges").innerHTML=SEM.map(s=>`<span class="badge b-${s}">${SEML[s]}: ${cnt[s]}</span>`).join("")+`<span class="badge" style="background:#30363d">${D.totales.empresas} empresas · ${D.totales.segmentos} segmentos</span>`;
- const fs=document.getElementById("fsys");Object.entries(sist).forEach(([k,v])=>fs.add(new Option(v,k)));
- render();
- ["q","fsys","fsem"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+  const cnt={};SEM.forEach(s=>cnt[s[0]]=0);D.segmentos.forEach(s=>cnt[s.semaforo]++);
+  const falta=cnt.hueco+cnt.sin_datos+cnt.dependencia_exterior;
+  const kpis=[["Empresas",D.totales.empresas,"",""],["Segmentos",D.totales.segmentos,"",""],["Cubiertos",cnt.cubierto,"española verificada",""],["Nos falta",falta,"hueco + sin datos + dependencia","accent"],["Webs verificadas",D.totales.webs_verificadas,"de "+D.totales.webs+" con enlace",""]];
+  $("kpis").innerHTML=kpis.map(k=>`<article class="nz-kpi ${k[3]==="accent"?"nz-kpi--accent":""}"><span class="nz-kpi__label">${k[0]}</span><span class="nz-kpi__value">${k[1]}</span>${k[2]?`<span class="nz-kpi__delta">${k[2]}</span>`:""}</article>`).join("");
+  const fs=$("fsys");Object.entries(D.sistemas).forEach(([k,v])=>fs.add(new Option(v,k)));
+  const fe=$("fsem");SEM.forEach(s=>fe.add(new Option(s[2],s[0])));
+  render();
+  ["q","fsys","fsem"].forEach(id=>$(id).addEventListener("input",()=>{selSeg="";render()}));
+  $("detalle").addEventListener("click",e=>{if(e.target===$("detalle"))$("detalle").close()});
+}
+function filtered(){
+  const q=$("q").value.toLowerCase(),fs=$("fsys").value,fsem=$("fsem").value;
+  const sm={};D.segmentos.forEach(s=>sm[s.id]=s);
+  const segs=D.segmentos.filter(s=>(!fs||s.sistema===fs)&&(!fsem||s.semaforo===fsem)&&(!selSeg||s.id===selSeg));
+  const segset=new Set(segs.map(s=>s.id));
+  const emp=D.empresas.filter(e=>segset.has(e.segmento)&&(!q||(e.nombre+" "+e.aporte+" "+sm[e.segmento].nombre+" "+sm[e.segmento].cnae+" "+(e.sede||"")).toLowerCase().includes(q)));
+  return {segs,emp,sm};
 }
 function render(){
- const q=document.getElementById("q").value.toLowerCase(),fs=document.getElementById("fsys").value,fsem=document.getElementById("fsem").value;
- const segs=D.segmentos.filter(s=>(!fs||s.sistema===fs)&&(!fsem||s.semaforo===fsem));
- const segmap={};D.segmentos.forEach(s=>segmap[s.id]=s);
- const emp=D.empresas.filter(e=>{const s=segmap[e.segmento];return s&&(!fs||s.sistema===fs)&&(!fsem||s.semaforo===fsem)&&(!q||(e.nombre+" "+s.nombre+" "+s.cnae+" "+(e.sede||"")).toLowerCase().includes(q));});
- const empBySeg={};emp.forEach(e=>{(empBySeg[e.segmento]=empBySeg[e.segmento]||[]).push(e)});
- // grid por sistema
- const bySys={};segs.forEach(s=>{(bySys[s.sistema]=bySys[s.sistema]||[]).push(s)});
- document.getElementById("grid").innerHTML=Object.entries(bySys).map(([sid,ss])=>{
-  ss.sort((a,b)=>SEM.indexOf(a.semaforo)-SEM.indexOf(b.semaforo));
-  return `<div class="sys"><h3>${D.sistemas[sid]}<small>${ss.length} seg</small></h3>`+ss.map(s=>{
-   const n=(empBySeg[s.id]||[]).length;
-   return `<div class="seg" title="${s.nombre} · CNAE ${s.cnae} · ${SEML[s.semaforo]}"><span class="dot d-${s.semaforo}"></span><span class="nm">${s.nombre}</span><span class="ct">${n} emp</span></div>`;
-  }).join("")+`</div>`;
- }).join("");
- // tabla
- document.querySelector("#tbl tbody").innerHTML=emp.slice(0,600).map(e=>{const s=segmap[e.segmento];
-  return `<tr><td>${e.nombre}${e.sede?` <span class="tag">${e.sede}</span>`:""}</td><td>${s.nombre}</td><td>${D.sistemas[s.sistema]}</td><td>${e.espanola?'<span class="tag es">ES</span>':'<span class="tag">extr.</span>'}${e.nota?` <span class="tag">${e.nota}</span>`:""}</td><td>${e.verificado?'<span class="tag v">✓</span>':'<span class="tag">cur.</span>'}</td><td style="color:var(--muted);font-size:11.5px">${e.fuente}</td></tr>`;
- }).join("");
- const uq=new Set(emp.map(e=>e.nombre)).size;document.getElementById("count").textContent=`${uq} empresas · ${emp.length} vínculos · ${segs.length} segmentos`+(emp.length>600?" (tabla limitada a 600 filas)":"");
- // huecos
- const h=D.segmentos.filter(s=>["hueco","sin_datos","dependencia_exterior"].includes(s.semaforo)&&(!fs||s.sistema===fs));
- document.getElementById("huecos-t").textContent=`Dónde nos falta (${h.length} segmentos)`;
- document.getElementById("huecos").innerHTML=h.map(s=>`<div class="hueco-item"><span class="dot d-${s.semaforo}" style="display:inline-block;margin-right:7px"></span><strong>${s.nombre}</strong> · ${D.sistemas[s.sistema]} · <span style="color:var(--muted)">${SEML[s.semaforo]}${s.semaforo==="sin_datos"?" (pendiente de curar)":""}</span></div>`).join("")||'<div class="hueco-item">Ninguno en este filtro.</div>';
+  const {segs,emp,sm}=filtered();
+  const bySys={};segs.forEach(s=>{(bySys[s.sistema]=bySys[s.sistema]||[]).push(s)});
+  const eBySeg={};emp.forEach(e=>{(eBySeg[e.segmento]=eBySeg[e.segmento]||[]).push(e)});
+  $("grid").innerHTML=Object.entries(bySys).map(([sid,ss])=>{
+    ss.sort((a,b)=>SEM.findIndex(x=>x[0]===a.semaforo)-SEM.findIndex(x=>x[0]===b.semaforo));
+    return `<article class="nz-article nz-stack nz-stack--2xs"><h3 class="nz-h3">${esc(D.sistemas[sid])} <span class="nz-lbl">${ss.length} seg</span></h3>`+
+      ss.map(s=>`<button class="nz-cluster nz-btn nz-btn--ghost nz-btn--sm" style="justify-content:flex-start;width:100%" data-seg="${s.id}" title="${esc(LBL[s.semaforo])} · CNAE ${s.cnae}"><span class="${BADGE[s.semaforo]}">${(eBySeg[s.id]||[]).length}</span><span class="nz-text--peso-medio">${esc(s.nombre)}</span></button>`).join("")+`</article>`;
+  }).join("")||'<div class="nz-empty"><p class="nz-text--muted">Sin segmentos en este filtro.</p></div>';
+  $("grid").querySelectorAll("[data-seg]").forEach(b=>b.addEventListener("click",()=>{selSeg=b.dataset.seg;$("fsem").value="";render();$("empresas").scrollIntoView({behavior:"smooth"})}));
+  const uq=new Set(emp.map(e=>e.nombre)).size;
+  $("count").textContent=`${uq} empresas · ${emp.length} vínculos empresa–segmento · ${segs.length} segmentos`+(emp.length>500?" (tabla limitada a 500 filas)":"");
+  $("tabla-estado").innerHTML=emp.length?"":'<div class="nz-empty"><p class="nz-text--muted">Ninguna empresa coincide con el filtro.</p></div>';
+  document.querySelector("#tbl tbody").innerHTML=emp.slice(0,500).map((e,i)=>{const s=sm[e.segmento];
+    const web=e.web?`<a class="nz-link" href="${esc(e.web)}" target="_blank" rel="noopener">${e.web_verificado?"web ✓":"web"}</a>`:'<span class="nz-text--muted">—</span>';
+    return `<tr data-i="${i}" style="cursor:pointer"><td data-etiqueta="Empresa"><span class="nz-text--peso-fuerte">${esc(e.nombre)}</span>${e.sede?` <span class="nz-lbl">${esc(e.sede)}</span>`:""}</td><td data-etiqueta="Qué aporta">${esc(e.aporte)||'<span class="nz-text--muted">—</span>'}</td><td data-etiqueta="Segmento">${esc(s.nombre)} <span class="${BADGE[s.semaforo]}">${esc(LBL[s.semaforo])}</span></td><td data-etiqueta="Origen">${e.espanola?'<span class="nz-badge nz-badge--brand">ES</span>':'<span class="nz-badge nz-badge--neutral">extr.</span>'}</td><td data-etiqueta="Verif.">${e.verificado?'<span class="nz-badge nz-badge--success">verif.</span>':'<span class="nz-badge nz-badge--neutral">cur.</span>'}</td><td data-etiqueta="Web">${web}</td></tr>`;
+  }).join("");
+  document.querySelectorAll("#tbl tbody tr").forEach(tr=>tr.addEventListener("click",ev=>{if(ev.target.closest("a"))return;abrir(emp[+tr.dataset.i],sm)}));
+  const h=D.segmentos.filter(s=>["hueco","sin_datos","dependencia_exterior"].includes(s.semaforo)&&(!$("fsys").value||s.sistema===$("fsys").value));
+  $("huecos-t").textContent=`Dónde nos falta (${h.length} segmentos)`;
+  $("huecos-list").innerHTML=h.map(s=>`<div class="nz-cluster"><span class="${BADGE[s.semaforo]}">${esc(LBL[s.semaforo])}</span><span class="nz-text--peso-medio">${esc(s.nombre)}</span><span class="nz-lbl">${esc(D.sistemas[s.sistema])} · CNAE ${s.cnae}${s.semaforo==="sin_datos"?" · pendiente de curar":""}</span></div>`).join("")||'<p class="nz-text--muted">Ninguno en este filtro.</p>';
+}
+function abrir(e,sm){
+  const s=sm[e.segmento];
+  $("detalle-body").innerHTML=`<h2 class="nz-h2">${esc(e.nombre)}</h2>
+  <div class="nz-cluster"><span class="${BADGE[s.semaforo]}">${esc(LBL[s.semaforo])}</span>${e.espanola?'<span class="nz-badge nz-badge--brand">Origen ES</span>':'<span class="nz-badge nz-badge--neutral">Extranjera</span>'}${e.verificado?'<span class="nz-badge nz-badge--success">Verificada</span>':'<span class="nz-badge nz-badge--neutral">Curaduría</span>'}</div>
+  <p class="nz-prose"><strong>Qué aporta:</strong> ${esc(e.aporte)||"pendiente de describir"}</p>
+  <div class="nz-stack nz-stack--2xs">
+    <span class="nz-lbl">Segmento</span><span class="nz-text--peso-medio">${esc(s.nombre)} · ${esc(D.sistemas[s.sistema])} · CNAE ${s.cnae}</span>
+    ${e.sede?`<span class="nz-lbl">Sede</span><span>${esc(e.sede)}</span>`:""}
+    ${e.nota?`<span class="nz-lbl">Nota</span><span>${esc(e.nota)}</span>`:""}
+    <span class="nz-lbl">Fuente</span><span class="nz-text--muted">${esc(e.fuente)}</span>
+  </div>
+  <div class="nz-cluster">${e.web?`<a class="nz-btn nz-btn--accent" href="${esc(e.web)}" target="_blank" rel="noopener">Abrir web${e.web_verificado?" (verificada)":""}</a>`:'<span class="nz-text--muted">Sin web confirmada</span>'}<button class="nz-btn nz-btn--ghost" id="cerrar">Cerrar</button></div>`;
+  $("detalle").showModal();
+  $("cerrar").addEventListener("click",()=>$("detalle").close());
 }
 </script>
 </body>

@@ -1,0 +1,424 @@
+nombre,web,web_verificado,aporte,sede
+ACS,https://www.grupoacs.com,true,Constructora y concesionaria de infraestructuras (grupo Cobra/Dragados),
+Ferrovial,https://www.ferrovial.com,true,"Constructora y operador de infraestructuras (autopistas, aeropuertos)",
+Acciona,https://www.acciona.com,true,Constructora y promotora de infraestructuras y energía renovable,
+Sacyr,https://www.sacyr.com,true,Constructora y concesionaria de infraestructuras,
+FCC,https://www.fcc.es,true,"Constructora y servicios (Aqualia, Cementos Portland)",
+OHLA,https://www.ohla-group.com,true,Constructora de obra civil e infraestructuras,
+Elecnor,https://www.elecnor.com,true,Ingeniería y construcción de infraestructuras eléctricas y de transporte,
+Cobra,https://www.cobraservicios.com,false,Instalaciones eléctricas y de redes (grupo ACS),
+Dragados,https://www.dragados.com,true,Obra civil y cimentaciones (grupo ACS),
+Sanjosé,https://www.sanjose.es,true,Constructora de obra civil y edificación,
+Cementos Portland Valderrivas,https://www.valderrivas.es,true,Fabricante de cemento y hormigón (grupo FCC),
+Cemex España,https://www.cemex.es,true,"Cemento y hormigón (filial MX, plantas en ES)",
+Holcim España,https://www.holcim.es,true,Cemento y hormigón (filial CH),
+Heidelberg Materials España,https://www.heidelbergmaterials.es,true,Cemento y hormigón (filial DE),
+Acerinox,https://www.acerinox.com,true,Fabricante de acero inoxidable,
+Celsa,https://www.celsagroup.com,true,Acero y estructura metálica (grupo Celsa),
+Megasa,https://www.megasa.es,false,Acero y estructura metálica,
+Acería Compacta de Bizkaia,https://www.acbizkaia.com,false,Acero (acería compacta),
+Ormazabal,https://www.ormazabal.com,true,Transformadores y aparamenta de distribución (Velatia),
+ZIV,https://www.ziv.es,true,Aparamenta y protecciones de red (Ormazabal/Velatia),
+Ingeteam,https://www.ingeteam.com,true,"Electrónica de potencia, inversores y HVDC",
+ABB España,https://new.abb.com,false,"Transformadores, aparamenta y UPS (filial, planta en ES)",
+Siemens España,https://www.siemens.com,false,"Aparamenta, automatización y redes (filial)",
+Schneider Electric España,https://www.se.com/es,true,"Distribución eléctrica, UPS y busduct (filial)",
+Salicru,https://www.salicru.com,true,Fabricante español de UPS/SAI y electrónica de potencia,
+Eaton España,https://www.eaton.com/es,true,UPS y distribución eléctrica (filial),
+Himoinsa,https://www.himoinsa.com,false,Fabricante español de grupos electrógenos (Murcia),
+Caterpillar España,https://www.cat.com/es_ES,true,Grupos electrógenos y motores (filial),
+Cummins España,https://www.cummins.com/es,true,Grupos electrógenos y motores (filial),
+Redeia,https://www.redeia.com,true,Operador del sistema eléctrico y TSO (REE),
+Iberdrola Distribución,https://www.iberdrola.es,true,Distribución eléctrica (DSO),
+Endesa Distribución,https://www.endesa.com,true,"Distribución eléctrica (DSO, e-distribución)",
+Naturgy Distribución,https://www.naturgy.es,true,Distribución eléctrica y gas (DSO),
+EDP Distribución,https://www.edp.com/es,true,Distribución eléctrica (filial PT),
+Prodiel,https://www.prodiel.com,true,EPC de plantas renovables y líneas eléctricas,
+T-Solar,https://www.t-solar.com,true,EPC e instalación de plantas fotovoltaicas,
+Iberdrola,https://www.iberdrola.com,true,Generación y comercialización eléctrica (renovables),
+Endesa,https://www.endesa.com,true,"Generación y comercialización eléctrica (origen ES, grupo Enel)",
+Naturgy,https://www.naturgy.com,true,Generación y comercialización de gas y electricidad,
+EDP España,https://www.edp.com/es,true,Generación renovable (filial PT),
+Acciona Energía,https://www.acciona-energia.com,true,Promotora y operadora de renovables,
+Repsol,https://www.repsol.com,true,Generación y comercialización (multienergía),
+Capital Energy,https://www.capitalenergy.es,false,Promotora de renovables (eólica y FV),
+Forestalia,https://www.forestalia.es,false,Promotora de renovables,
+Coxabengoa,https://www.coxabengoa.com,false,EPC y promoción de renovables y redes,
+Grenergy,https://www.grenergy.es,false,Promotora de renovables y almacenamiento,
+Solaria,https://www.solariagroup.com,false,Promotora de solar FV,
+Carrier España,https://www.carrier.com/es,true,Chillers y climatización (filial),
+Daikin España,https://www.daikin.es,true,Chillers y climatización (filial),
+Stulz,https://www.stulz.de,true,CRAC/CRAH de precisión para data centers (DE),
+HiRef,https://www.hiref.it,true,CRAC y refrigeración de precisión (IT),
+Trane,https://www.trane.com,true,Chillers y HVAC (US),
+Intarcon,https://www.intarcon.com,true,Refrigeración industrial y free cooling (Valencia),
+Telefónica,https://www.telefonica.com,true,Operador de fibra y transporte óptico,
+Adamo,https://www.adamo.es,true,Operador de fibra óptica,
+Avatel,https://www.avatel.es,true,Operador de fibra óptica,
+Eurona,https://www.eurona.com,false,Operador de fibra y telecom,
+Altecom,https://www.altecom.net,false,Operador de fibra y telecom,
+Ciena,https://www.ciena.com,true,DWDM y transporte óptico (US),
+Nokia,https://www.nokia.com,true,DWDM y redes ópticas (FI),
+Infinera,https://www.infinera.com,true,Transporte óptico DWDM (US),
+Dell España,https://www.dell.com/es,true,Servidores OEM (US),
+HPE,https://www.hpe.com,false,Servidores OEM (US),
+Lenovo,https://www.lenovo.com,true,Servidores OEM (CN),
+Atos,https://atos.net,true,Servidores e integración (FR),
+Rittal España,https://www.rittal.com,false,Racks y bastidores (DE),
+Sener,https://www.sener.es,true,Ingeniería e integración,
+GTI,https://www.gti.es,true,Integración de sistemas y software,
+Detnov,https://www.detnov.com,true,Fabricante español de detección de incendios (Valencia),
+Bosch Seguridad,https://www.boschsecurity.com,true,Detección y seguridad (DE),
+Honeywell,https://www.honeywell.com,true,"Detección, extinción y seguridad (US)",
+Tyco,https://www.tyco-fire.com,true,Extinción y rociadores (US),
+3M Novec,https://www.3m.com,true,Gas limpio de extinción (US),
+Hikvision,https://www.hikvision.com,true,CCTV y seguridad física (CN),
+Axis,https://www.axis.com,true,CCTV y vídeo en red (SE),
+Oracle,https://www.oracle.com,true,Cloud e hiperscaler (US),
+IBM,https://www.ibm.com,true,Cloud e hiperscaler (US),
+OVHcloud,https://www.ovhcloud.com,true,Cloud europeo (FR),
+Arsys,https://www.arsys.es,true,Cloud y data center español (La Rioja),
+Acens,https://www.acens.com,true,Cloud y data center español,
+TotalEnergies,https://totalenergies.es,true,Comercialización y PPA (FR),
+Audax,https://www.audaxrenovables.com,true,Comercialización y PPA renovable,
+Holaluz,https://www.holaluz.com,false,Comercialización eléctrica renovable,
+Octopus Energy España,https://octopusenergy.es,true,Comercialización eléctrica (UK),
+Factor Energia,https://www.factorenergia.com,true,Comercialización eléctrica,
+BSC,https://www.bsc.es,true,Supercomputación e IA (centro público),
+Gradiant,https://www.gradiant.org,true,Centro tecnológico de IA y telecom,
+Vicomtech,https://www.vicomtech.org,true,Centro tecnológico de IA aplicada,
+Air Liquide España,https://www.airliquide.es,false,Gases electrónicos (FR),
+Abelló Linde,https://www.linde.es,true,Gases electrónicos (DE/UK),
+Praxair,https://www.praxair.com,true,Gases industriales (US),
+Diamond Foundry,https://www.diamondfoundry.com,true,"Obleas de diamante sintético (US, planta en Trujillo/Zaragoza)",
+Siltronic,https://www.siltronic.com,true,Obleas de silicio (DE),
+SUMCO,https://www.sumcosi.com,true,Obleas de silicio (JP),
+TSMC,https://www.tsmc.com,true,Foundry de vanguardia (TW),
+Intel,https://www.intel.com,true,Foundry y diseño (US),
+Samsung,https://www.samsung.com,true,Foundry y memoria (KR),
+GlobalFoundries,https://gf.com,true,Foundry (US),
+ASML,https://www.asml.com,true,Litografía EUV (NL),
+Canon,https://www.canon.com,true,Litografía (JP),
+Nikon,https://www.nikon.com,true,Litografía (JP),
+Synopsys,https://www.synopsys.com,true,EDA y IP (US),
+Cadence,https://www.cadence.com,true,EDA y IP (US),
+Siemens EDA,https://eda.sw.siemens.com,true,EDA (DE),
+ASE,https://www.aseglobal.com,true,Packaging y test (TW),
+Amkor,https://www.amkor.com,true,Packaging y test (US),
+AT&S,https://www.ats.net,true,Sustratos y packaging (AT),
+NVIDIA,https://www.nvidia.com,true,GPU y aceleradores de IA (US),
+AMD,https://www.amd.com,true,GPU y CPU (US),
+Arm,https://www.arm.com,true,IP de cores (UK),
+SiFive,https://www.sifive.com,true,IP RISC-V (US),
+Openchip,https://openchip.eu,false,Diseño de aceleradores IA/HPC RISC-V (Barcelona),
+Semidynamics,https://semidynamics.com,true,Diseño de cores RISC-V y SoC para IA (Barcelona),
+KDPOF,https://www.kdpoF.com,true,Comunicación óptica POF y rugged optical (Madrid),
+Innova IRV Microelectronics,https://www.innovairv.com,true,Microelectrónica (Fundación Instituto Ricardo Valle),
+DAS Photonics,https://www.dasphotonics.com,true,Fotónica integrada y sensing (Valencia),
+iPronics,https://ipronics.com,true,Procesador fotónico programable (Valencia),
+VLC Photonics,https://www.vlcphotonics.com,true,Fabricación de circuitos fotónicos (Valencia),
+Wooptix,https://wooptix.com,true,Metrología y equipos de medida (S.C. Tenerife),
+Ideaded,https://www.ideaded.com,true,Chips beyond-silicon y sustratos flexibles (Viladecans),
+Quantix Edge Security,https://www.quantixedge.com,true,Microcontroladores y elementos seguros (Murcia),
+Sensing & Control Systems,https://www.sensingcontrol.com,true,Coprocesador de aceleración IA (Barcelona),
+Maxwell Applied Technologies,https://www.maxwell-at.com,false,Sistemas de comunicación (A Coruña),
+Vodafone Intelligent Solutions,https://www.vodafone.com,true,Arquitectura chip abierta (Málaga),
+Derivados del Flúor,https://www.derivadosdelfluor.com,false,Químicos electrónicos de flúor,
+Odin Solutions,https://www.odinsolutions.es,false,Seguridad microelectrónica (Murcia),
+AWS,https://aws.amazon.com,true,Hiperscaler / cloud (US),
+Google,https://cloud.google.com,true,Hiperscaler / cloud (US),
+Microsoft,https://azure.microsoft.com,true,Hiperscaler / cloud (US),
+Equinix,https://www.equinix.com,true,Colocation e interconexión (US),
+Digital Realty,https://www.digitalrealty.com,true,Colocation (US),
+DATA4,https://www.data4.com,false,Colocation (FR),
+Nabiax,https://www.nabiax.com,true,Colocation español (grupo Telefónica/Ardian),
+CyrusOne,https://www.cyrusone.com,true,Colocation (US),
+Global Switch,https://www.globalswitch.com,true,Colocation (UK),
+QTS,https://www.qtsdatacenters.com,true,Colocation (US),
+Merlin Edged,https://www.merlinedged.com,false,Colocation edge (US),
+NTT DATA,https://www.nttdata.com,true,Colocation y servicios TI (JP),
+DayOne,https://www.dayonedc.com,true,Colocation (SG),
+nLighten,https://www.nlighten.com,true,Colocation edge (FR),
+DCD,https://www.datacenterdynamics.com,true,Medios y eventos de data centers,
+IMDC,https://www.infrastructuremasons.org,false,Asociación Infrastructure Masons,
+Lyntia,https://www.lyntia.com,true,Operador de fibra y redes neutras,
+Espaciorack,https://www.espaciorack.com,true,Racks y bastidores,
+Quark (Sener Group),https://www.quark.es,false,Ingeniería y construcción (grupo Sener),
+Grupo Aire,https://www.grupoaire.com,false,Operador de telecom y fibra (Aire Networks),
+Walhalla,https://www.walhalla.es,true,Data center,
+Vaultica,https://www.vaultica.com,true,Data center,
+Nixval,https://www.nixval.com,true,Data center,
+Mediterra,https://www.mediterra.es,true,Data center,
+Apto,https://www.apto.es,false,Data center,
+Adam,https://www.adam.es,true,Data center,
+Kumo Networks,https://www.kumonetworks.com,true,Data center / redes,
+Sales4U,https://www.sales4u.com,true,Servicios de data center,
+"ENERGYWORKS CARBALLO, S.L.",,false,"1 planta(s) de cogeneración, 13.2 MW (principal: Carballo)",Carballo
+"EPIFANIO CAMPO, S.L.",,false,"1 planta(s) de cogeneración, 4.1 MW (principal: Laracha, A)","Laracha, A"
+"COGENERACION IESA INTERMALTA, S.A.",,false,"1 planta(s) de cogeneración, 3.3 MW (principal: Albacete)",Albacete
+"DESARROLLOS FOTOVOLTAICOS MOS DEL BOU, S.L.U.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Albatera)",Albatera
+"INGENIERIA URBANA, S.A. (INUSA)",,false,"1 planta(s) de cogeneración, 2.1 MW (principal: Alicante/Alacant)",Alicante/Alacant
+"ISF FERJOPI, SL",,false,"4 planta(s) de solar FV, 3.4 MW (principal: Alicante/Alacant)",Alicante/Alacant
+"DERIVADOS DE LA LUZ, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Alicante/Alacant)",Alicante/Alacant
+"MARCO INVERSIONES, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Aspe)",Aspe
+"NEUMATICOS ENCA, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Aspe)",Aspe
+"ELECTRO MARIOLA, S.L.",,false,"1 planta(s) de cogeneración, 5.4 MW (principal: Banyeres de Mariola)",Banyeres de Mariola
+"CARTONAJES LA PLANA, S.L.",,false,"2 planta(s) de solar FV, cogeneración, 2.4 MW (principal: Banyeres de Mariola)",Banyeres de Mariola
+"SUN INVEST IBERIA CINCUENTA Y CUATRO, S.L.",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Beniarbeig)",Beniarbeig
+"HERRERA SOLAR FOTOVOLTAICA NUMERO 29, S.L",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Beniarbeig)",Beniarbeig
+"ACTIU BERBEGAL Y FORMAS, S.A.",,false,"1 planta(s) de solar FV, 4.9 MW (principal: Castalla)",Castalla
+"ALODA INVERSIONES, S.L.",,false,"1 planta(s) de solar FV, 3.2 MW (principal: Crevillent)",Crevillent
+"2008 KILOWATIOS FAMILIARES, S.L.",,false,"1 planta(s) de solar FV, 3.4 MW (principal: Crevillent)",Crevillent
+"FOTOVOLTAICA LOLA SOL, S.C.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Dolores)",Dolores
+"INDUSTRIAS CLIMBER, S.A.",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Ibi)",Ibi
+"FUTURO SOLAR DEL MEDITERRANEO 1, S.L.",,false,"1 planta(s) de solar FV, 1.8 MW (principal: Monforte del Cid)",Monforte del Cid
+"AKRA-MARMOL, S.L.",,false,"1 planta(s) de solar FV, 0.9 MW (principal: Monforte del Cid)",Monforte del Cid
+ESF  SPANIEN 0422 S.L.U,,false,"2 planta(s) de solar FV, 4.4 MW (principal: Monóvar/Monòver)",Monóvar/Monòver
+"INVERSIONES VALLTORTA, S.L.",,false,"1 planta(s) de solar FV, 2.5 MW (principal: Pinós, el/Pinoso)","Pinós, el/Pinoso"
+"ZINERTIA RENOVABLES AASCV, S.L.",,false,"2 planta(s) de solar FV, 2.5 MW (principal: San Vicente del Raspeig/Sant Vicent del Raspeig)",San Vicente del Raspeig/Sant Vicent del Raspeig
+"AQUAGEST LEVANTE, S.A.",,false,"1 planta(s) de solar FV, 0.8 MW (principal: Santa Pola)",Santa Pola
+"IM2 SYSTEMS, S.L.U.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Teulada)",Teulada
+"SALINERA AÑANA, S.L.",,false,"1 planta(s) de cogeneración, 7.2 MW (principal: Añana)",Añana
+"VIVIENDA Y SUELO DE EUSKADI, SA (VISESA)",,false,"1 planta(s) de cogeneración, 0.1 MW (principal: Laudio/Llodio)",Laudio/Llodio
+"BODEGAS FERNÁNDEZ DE PIÉROLA, S.L.",,false,"1 planta(s) de eólica, 0.1 MW (principal: Moreda de Álava/Moreda Araba)",Moreda de Álava/Moreda Araba
+"ALBERTIA ETXEA, S.L.",,false,"1 planta(s) de cogeneración, 0.0 MW (principal: Vitoria-Gasteiz)",Vitoria-Gasteiz
+INSTALACIONES Y MONTAJES ELÉCTRICOS DEL VALLE AGUAYO S.A.,,false,"1 planta(s) de eólica, 0.0 MW (principal: Vitoria-Gasteiz)",Vitoria-Gasteiz
+"CORPORACION ALIMENTARIA PEÑASANTA, S.A.",,false,"1 planta(s) de cogeneración, 9.8 MW (principal: Siero)",Siero
+"ALTEN ALCONERA DOS, S.L.",,false,"1 planta(s) de solar FV, 7.8 MW (principal: Alconera)",Alconera
+"AGROPECUARIA OLID Y DERIVADOS, SL",,false,"1 planta(s) de solar FV, 1.7 MW (principal: Almendral)",Almendral
+"SOLARPAC PROMO CATORCE, SLU",,false,"1 planta(s) de solar FV, 4.0 MW (principal: Llerena)",Llerena
+"SOLARPAC PROMO CINCUENTA, SLU",,false,"1 planta(s) de solar FV, 4.0 MW (principal: Llerena)",Llerena
+"DANALU ENERGIA SOLAR, SL",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Olivenza)",Olivenza
+"JUAN DEL POZO SÁNCHEZ, S.L.",,false,"1 planta(s) de cogeneración, 4.0 MW (principal: Puebla de Alcocer)",Puebla de Alcocer
+"GLOBASOL VILLANUEVA 1, S.L.",,false,"1 planta(s) de solar FV, 10.0 MW (principal: Villanueva de la Serena)",Villanueva de la Serena
+PFV SA CASETA,,false,"1 planta(s) de solar FV, 21.8 MW (principal: Llucmajor)",Llucmajor
+IF 1 PARC FOTOVOLTAIC SA GRUTA,,false,"1 planta(s) de solar FV, 2.5 MW (principal: Manacor)",Manacor
+PFV SA COMETA,,false,"1 planta(s) de solar FV, 3.5 MW (principal: Salines, Ses)","Salines, Ses"
+"IF PREDIO SON JORDI, SL",,false,"1 planta(s) de solar FV, 1.8 MW (principal: Son Servera)",Son Servera
+"I.F. BCN GODIA, S.L.",,false,"1 planta(s) de solar FV, 1.2 MW (principal: Castellbisbal)",Castellbisbal
+"MERCERIZADOS GUASCH, S.A.",,false,"1 planta(s) de cogeneración, 1.4 MW (principal: Monistrol de Montserrat)",Monistrol de Montserrat
+"DAMM, SA",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Prat de Llobregat, El)","Prat de Llobregat, El"
+"ECOPARC DEL MEDITERRANI, S.A",,false,"1 planta(s) de cogeneración, 4.2 MW (principal: Sant Adrià de Besòs)",Sant Adrià de Besòs
+"CITELUM IBERICA, SA",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Sant Fost de Campsentelles)",Sant Fost de Campsentelles
+"FERROVIAL SERVICIOS, S.A.",,false,"2 planta(s) de cogeneración, 0.2 MW (principal: Bilbao)",Bilbao
+"BILBAO KIROLAK-IMD, S.A.",,false,"1 planta(s) de cogeneración, 0.1 MW (principal: Bilbao)",Bilbao
+"SOCIEDAD INMOBILIARIA IGUALATORIO MÉDICO QUIRÚRGICO, S.A.",,false,"1 planta(s) de cogeneración, 0.1 MW (principal: Bilbao)",Bilbao
+"URIARTE SAFYBOX, S.A.",,false,"1 planta(s) de eólica, 0.0 MW (principal: Lezama)",Lezama
+"BEFESA VALORIZACION DE AZUFRE, S.L.U.",,false,"1 planta(s) de cogeneración, 12.2 MW (principal: Zierbena)",Zierbena
+"AGRISOL TECNOINMOBILIARIA, SL",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Aldeacentenera)",Aldeacentenera
+"TSK ELECTRÓNICA Y ELECTRICIDAD, S.A.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Logrosán)",Logrosán
+"ALFA VEGA, SA",,false,"1 planta(s) de solar FV, 0.9 MW (principal: Talayuela)",Talayuela
+"SOCIEDAD IBERICA DE GENERACIÓN DE ENERGÍA FOTOVOLTAICA I, S.L.",,false,"1 planta(s) de solar FV, 1.4 MW (principal: Talayuela)",Talayuela
+"ASOCIACION DE URBANAS Y RUSTICAS, SA",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Talayuela)",Talayuela
+"ENERGIA FOTOVOLTAICA MIRAMONTES, SL",,false,"1 planta(s) de solar FV, 0.8 MW (principal: Talayuela)",Talayuela
+"FOTOWATIO ENERGIA SOLAR, SL",,false,"1 planta(s) de solar FV, 30.0 MW (principal: Trujillo)",Trujillo
+"ENERGIAS VERA CINCO, SL",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Villanueva de la Vera)",Villanueva de la Vera
+"AURINKO BETA, S.L.",,false,"1 planta(s) de solar FV, 1.2 MW (principal: Jerez de la Frontera)",Jerez de la Frontera
+ENERGY VBH INSTAFOTOVOLTAICA. S.L.,,false,"1 planta(s) de solar FV, 0.7 MW (principal: Olvera)",Olvera
+"TECNOSALINAS TECNOHUERTAS 110, S.L.",,false,"1 planta(s) de solar FV, 1.8 MW (principal: Sanlúcar de Barrameda)",Sanlúcar de Barrameda
+IGT-INGETED SL,,false,"1 planta(s) de solar FV, 2.0 MW (principal: Villamartín)",Villamartín
+"DELICATESSEN LA ERMITA, S.L.",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Cabezón de la Sal)",Cabezón de la Sal
+"ATOMIZADAS ALCORA,S.A.-AMIZALSA",,false,"1 planta(s) de cogeneración, 12.1 MW (principal: Alcora, l')","Alcora, l'"
+"ARCILLA BLANCA, S.A.",,false,"1 planta(s) de cogeneración, 10.0 MW (principal: Alcora, l')","Alcora, l'"
+"HUERTA SOLAR ATZENETA CATORCE, S.L.",,false,"1 planta(s) de solar FV, 1.5 MW (principal: Atzeneta del Maestrat)",Atzeneta del Maestrat
+"ARBAYUN INGENIEROS, S.L.",,false,"1 planta(s) de solar FV, 2.0 MW (principal: Atzeneta del Maestrat)",Atzeneta del Maestrat
+"BENASOL ENERGIA RENOVABLE, SL",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Benassal)",Benassal
+"AGRIOS DE NULES, S.L.",,false,"1 planta(s) de solar FV, 3.0 MW (principal: Cabanes)",Cabanes
+"UBE CHEMICAL EUROPE, S.A.",,false,"1 planta(s) de cogeneración, 16.8 MW (principal: Castellón de la Plana/Castelló de la Plana)",Castellón de la Plana/Castelló de la Plana
+"REAL CERÁMICA, S.A.U",,false,"1 planta(s) de cogeneración, 5.8 MW (principal: Chilches/Xilxes)",Chilches/Xilxes
+"PEDRERA SOL C, SL",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Mata de Morella, la)","Mata de Morella, la"
+"CERAMICA NULENSE, S.A.",,false,"1 planta(s) de cogeneración, 6.8 MW (principal: Nules)",Nules
+"ARCILLAS ATOMIZADAS, S.A.",,false,"1 planta(s) de cogeneración, 12.6 MW (principal: Onda)",Onda
+"ORTOSOL ENERGIA 1, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Onda)",Onda
+"AGRICOLAS GOZALBO Y MARTINEZ, S.A.",,false,"1 planta(s) de solar FV, 1.2 MW (principal: Onda)",Onda
+"HUERTA SOLAR ATZENETA TRES, S.L.",,false,"1 planta(s) de solar FV, 1.5 MW (principal: Onda)",Onda
+"MEDIO AMBIENTE SOLAR, S.A.",,false,"1 planta(s) de cogeneración, 7.3 MW (principal: Ribesalbes)",Ribesalbes
+"DANGLARS SINERGIAS, S.L.",,false,"1 planta(s) de solar FV, 0.9 MW (principal: Segorbe)",Segorbe
+"CULTIVOS ENERGETICOS GIMENEZ SEGARRA, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Vall d'Uixó, la)","Vall d'Uixó, la"
+"SUMBA PV III, S.L.U.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Vall d'Uixó, la)","Vall d'Uixó, la"
+"ENERGIAS RENOVABLES DE VILA-REAL CINCO, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Vila-real)",Vila-real
+"VIVER INFINITY SOLAR, S.L.",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Viver)",Viver
+"ADRIATICO ENERGIA SOLAR, SL",,false,"1 planta(s) de solar FV, 1.7 MW (principal: Almodóvar del Río)",Almodóvar del Río
+BARBA & FUENTE SOLAR S.L.,,false,"1 planta(s) de solar FV, 2.4 MW (principal: Baena)",Baena
+"HUERTO FOTOVOLTAICO DE BAENA CUARTO, SL",,false,"2 planta(s) de solar FV, 4.0 MW (principal: Baena)",Baena
+ENERGIA COGOLLA ALTA S.L.,,false,"1 planta(s) de solar FV, 0.9 MW (principal: Belalcázar)",Belalcázar
+"CORDOBESA DE ENERG. RENOVABLES 8, S.L.",,false,"1 planta(s) de solar FV, 9.9 MW (principal: Belmez)",Belmez
+"SDAD. COOP. AND. ALMAZARAS DE LA SUBBÉTICA, S.C.A.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Carcabuey)",Carcabuey
+"FOTOENERGIAS SOLANAS I, S.L.",,false,"1 planta(s) de solar FV, 2.0 MW (principal: Córdoba)",Córdoba
+"BE HAPPY COMPANIES 21, SL",,false,"1 planta(s) de solar FV, 1.9 MW (principal: Espejo)",Espejo
+"SKY SIERRESITA -CORTIJO VIEJO 1, S.L.",,false,"1 planta(s) de solar FV, 20.0 MW (principal: Espejo)",Espejo
+A. LUCENA BELLO SL,,false,"1 planta(s) de solar FV, 3.0 MW (principal: Espejo)",Espejo
+"SOLAR DE NORBA CINCUENTA, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Fuente Obejuna)",Fuente Obejuna
+"AFRICANA SUR ENERGIA, S.L.",,false,"1 planta(s) de solar FV, 6.1 MW (principal: Fuente Palmera)",Fuente Palmera
+"AP 100 POR 100 SOLAR, S.L. (ARTELMU)",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Lucena)",Lucena
+"ALCUBA E.Y.D., SLU",,false,"1 planta(s) de solar FV, 1.7 MW (principal: Peñarroya-Pueblonuevo)",Peñarroya-Pueblonuevo
+"BIOMASAS DE PUENTE GENIL, S.L.",,false,"1 planta(s) de cogeneración, 27.1 MW (principal: Puente Genil)",Puente Genil
+ALMI ENERGIA S.L,,false,"1 planta(s) de solar FV, 2.0 MW (principal: Villanueva del Duque)",Villanueva del Duque
+"INMOBILIARIA BITXOR, S.L.",,false,"1 planta(s) de cogeneración, 0.0 MW (principal: Aretxabaleta)",Aretxabaleta
+LEINTZ BAILARAKO EKIOLA S.COOP.,,false,"1 planta(s) de solar FV, 1.0 MW (principal: Arrasate/Mondragón)",Arrasate/Mondragón
+AZPEITIKO EKINDAR S COOP,,false,"1 planta(s) de solar FV, 1.0 MW (principal: Azpeitia)",Azpeitia
+"EKONDAKIN ENERGÍA Y MEDIOAMBIENTE, S.A.",,false,"1 planta(s) de cogeneración, 25.6 MW (principal: Donostia/San Sebastián)",Donostia/San Sebastián
+"MAIER, S. COOP",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Donostia/San Sebastián)",Donostia/San Sebastián
+"ARGUI LORE, S.L. (GUASCOR ENDANEA)",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Hondarribia)",Hondarribia
+ENNERA ENERGY AND MOBILITY S.A.,,false,"1 planta(s) de solar FV, 1.0 MW (principal: Lazkao)",Lazkao
+"GIPUZKOAKO URAK, S.A.",,false,"1 planta(s) de cogeneración, 0.1 MW (principal: Legorreta)",Legorreta
+"FOTOVOLTAICA CORTIJO VIEJO 3, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Aldeire)",Aldeire
+HUERTO SOLAR CAMINO DE GUZMENDO  6 SL.,,false,"1 planta(s) de solar FV, 0.6 MW (principal: Calahorra, La)","Calahorra, La"
+"C. ELECTRICA S.BENAMAUREL I, SL CMNO UVA PARRA",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Cúllar)",Cúllar
+ELECTROSOLAR DE APIS S.L.,,false,"1 planta(s) de solar FV, 0.9 MW (principal: Gabias, Las)","Gabias, Las"
+"C.E.SOLAR  BENAMAUREL VI, SL MACILUBAS 1000",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Galera)",Galera
+"AREMAT SOLARES, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Guadix)",Guadix
+"BITTER TWINS, SL",,false,"1 planta(s) de solar FV, 5.4 MW (principal: Huéscar)",Huéscar
+"LOJA SOLAR CINCO, SL",,false,"1 planta(s) de solar FV, 0.8 MW (principal: Loja)",Loja
+"CAMPO FOTOVOLTAICO LOS PRADOS, SL - ASF LOS PRADOS",,false,"1 planta(s) de solar FV, 1.8 MW (principal: Loja)",Loja
+MINI CENTRAL HIDROELÉCTRICA SALTO DEL DIABLILLO S.L.,,false,"1 planta(s) de hidráulica, 0.5 MW (principal: Moclín)",Moclín
+"AMADOR HERVAS GIL, S.L",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Ugíjar)",Ugíjar
+"ALDEASA EOLICO HEURTA SAN LUIS, S.A.",,false,"1 planta(s) de solar FV, 9.6 MW (principal: Ayamonte)",Ayamonte
+"ANDEVA SOLARI, S.L.",,false,"1 planta(s) de solar FV, 3.9 MW (principal: Calañas)",Calañas
+ATLANTIC COPPER. S.L.U.,,false,"1 planta(s) de cogeneración, 11.5 MW (principal: Huelva)",Huelva
+"ABETO ENERGIA SOLAR, SL",,false,"1 planta(s) de solar FV, 0.9 MW (principal: Manzanilla)",Manzanilla
+"PRODUCTOS LA JARA, S.A",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Moguer)",Moguer
+"ANDALUCIA SOLAR, SC - LA PALMA I",,false,"1 planta(s) de solar FV, 1.3 MW (principal: Palma del Condado, La)","Palma del Condado, La"
+"ENAGAS, S.A.",,false,"1 planta(s) de otra, 4.5 MW (principal: Palos de la Frontera)",Palos de la Frontera
+"LA ASCUA TXAMUSKA, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Valverde del Camino)",Valverde del Camino
+"COGENERACION PARA INDUSTRIA PAPELERA DE CAVLO, SL",,false,"1 planta(s) de cogeneración, 5.0 MW (principal: Grado, El)","Grado, El"
+PARQUE EÓLICO EL BALSÓN DE 30  MW DE ENERGÍAS EÓLICAS Y ECOLÓGICAS 58 SL DE GURREA DE GÁLLEGO (HUESCA),,false,"1 planta(s) de eólica, 31.1 MW (principal: Gurrea de Gállego)",Gurrea de Gállego
+"CENTRAL DE COGENERACIÓN 500 KW DE ENERGÍAS MARGUA, S.A. EN LAVANDERIAS DEL EBRO, S.A.",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Huesca)",Huesca
+MICROGENERACIÓN DE 20 KW DE HOTEL SANCHO ABARCA S. L.,,false,"1 planta(s) de cogeneración, 0.0 MW (principal: Huesca)",Huesca
+ALDEBARAN ENERGIA DEL GUADALQUIVIR S.L.,,false,"1 planta(s) de cogeneración, 6.0 MW (principal: Andújar)",Andújar
+ANSA PROYECT MENAGEMENT S.L.,,false,"1 planta(s) de solar FV, 1.4 MW (principal: Andújar)",Andújar
+"LAS SERAFINAS SOLAR I, S.L. AGRUPACION 4",,false,"2 planta(s) de solar FV, 2.5 MW (principal: Arjona)",Arjona
+COMPAÑÍA ENERGETICA DE LINARES S.L,,false,"1 planta(s) de cogeneración, 13.7 MW (principal: Jabalquinto)",Jabalquinto
+RESIDUOS SÓLIDOS URBANOS DE JAEN S.L.,,false,"2 planta(s) de cogeneración, 0.7 MW (principal: Jaén)",Jaén
+MANES ENERGIAS RENOVABLES S.L.,,false,"1 planta(s) de solar FV, 0.6 MW (principal: Jaén)",Jaén
+COOP. CAMP SANT GAIETA D'AITONA,,false,"1 planta(s) de solar FV, 0.5 MW (principal: Aitona)",Aitona
+"PUIG-PORC, S.L.",,false,"1 planta(s) de solar FV, 2.1 MW (principal: Artesa de Segre)",Artesa de Segre
+"CADISOL ENERGY, SL",,false,"1 planta(s) de solar FV, 1.2 MW (principal: Borges Blanques, Les)","Borges Blanques, Les"
+"CAMI BELLMUNT, SL",,false,"1 planta(s) de solar FV, 1.3 MW (principal: Juneda)",Juneda
+"URGELL ENERGIA, S.A. (ACEITES BORGES)",,false,"1 planta(s) de cogeneración, 4.6 MW (principal: Tàrrega)",Tàrrega
+"SMURFIT ESPAÑA,S.A. (ALCALA)-TEC 94, S.A.",,false,"1 planta(s) de cogeneración, 2.9 MW (principal: Alcalá de Henares)",Alcalá de Henares
+"VAROSA INMUEBLES, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Camarma de Esteruelas)",Camarma de Esteruelas
+"GENERACION PENINSULAR, S.L.",,false,"1 planta(s) de hidráulica, 0.2 MW (principal: Carabaña)",Carabaña
+"MOLGAS COGENERACIÓN GRACESA, S.A.",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Ciempozuelos)",Ciempozuelos
+"ELECOR, S.A.U. PARC. 13.2",,false,"1 planta(s) de cogeneración, 0.1 MW (principal: Colmenar Viejo)",Colmenar Viejo
+"ALBITE PROMOEUROPEA, SL",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Guadarrama)",Guadarrama
+"COMERCIAL MIRASIERRA, SA",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Madrid)",Madrid
+"I.F. ENERPAL MADRID, S.L.",,false,"1 planta(s) de cogeneración, 4.8 MW (principal: Madrid)",Madrid
+"SAMPOL INGENIERÍA Y OBRAS, S.A.",,false,"1 planta(s) de cogeneración, 33.0 MW (principal: Madrid)",Madrid
+"CIA. ESPAÑOLA TECNOLOGÍA, SAU",,false,"1 planta(s) de solar FV, 2.4 MW (principal: Madrid)",Madrid
+"TSOLAR AUTONOMA, S.L.",,false,"1 planta(s) de solar FV, 0.8 MW (principal: Madrid)",Madrid
+"BECOSA ENERGIAS RENOVABLES, S.A.",,false,"1 planta(s) de solar FV, 1.9 MW (principal: Sierra de Yeguas)",Sierra de Yeguas
+"ISFV ""ENERGÍAS PROINSOL, SL""",,false,"2 planta(s) de solar FV, 5.0 MW (principal: Alhama de Murcia)",Alhama de Murcia
+EACHE MEDITERRANEA S.L.  S279,,false,"1 planta(s) de solar FV, 3.1 MW (principal: Alhama de Murcia)",Alhama de Murcia
+ISFV DE 5 MW (LENTISCO FOTOVOLTAICA SL),,false,"1 planta(s) de solar FV, 5.0 MW (principal: Caravaca de la Cruz)",Caravaca de la Cruz
+"COMERCIAL ANGEL Y BEGOÑA, SLL",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Cartagena)",Cartagena
+SEFRAN BLENDS S.L.L.,,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Molina de Segura)",Molina de Segura
+"AGRICOLAS CAMPOLLANO, SL",,false,"1 planta(s) de solar FV, 1.8 MW (principal: Mula)",Mula
+"COGENERACION DESALADORA DUAL, SL",,false,"1 planta(s) de cogeneración, 1.5 MW (principal: Murcia)",Murcia
+"APLICACACIÓN SOLAR FOTOVOLTAICA LOS BRIANES, SL",,false,"1 planta(s) de solar FV, 1.5 MW (principal: Murcia)",Murcia
+ZINERTIA RENOVABLES ELC S.L.,,false,"1 planta(s) de solar FV, 0.6 MW (principal: Murcia)",Murcia
+"INFV POLARIS RENOVABLES ONE, S.L. SOBRE CUBIERTA",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Torre-Pacheco)",Torre-Pacheco
+"ISFV SC DE 2 MW  ""TOTANA IV""",,false,"2 planta(s) de solar FV, 4.0 MW (principal: Totana)",Totana
+"ISFV SC ""TOTANA VIII""",,false,"1 planta(s) de solar FV, 2.0 MW (principal: Totana)",Totana
+INCEI SA ARGUEDAS,,false,"1 planta(s) de solar FV, 1.5 MW (principal: Arguedas)",Arguedas
+"JUANVIER FOTOVOLTAICAS, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Cárcar)",Cárcar
+AGRALCO S. COOP.,,false,"1 planta(s) de cogeneración, 0.6 MW (principal: Estella-Lizarra)",Estella-Lizarra
+BIOENERGIA ULTZAMA S.A.,,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Irañeta)",Irañeta
+BIOENERGIA MENDI S.L.,,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Mendigorría)",Mendigorría
+ENERGIAS RENOVABLES ARNETUM SL (RADA II),,false,"1 planta(s) de solar FV, 2.3 MW (principal: Murillo el Cuende)",Murillo el Cuende
+"GONVAUTO NAVARRA, S.A",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Noáin (Valle de Elorz)/Noain (Elortzibar))",Noáin (Valle de Elorz)/Noain (Elortzibar)
+LIEBHERR INDUSTRIAS METÁLICAS S.A.,,false,"1 planta(s) de solar FV, 0.7 MW (principal: Pamplona/Iruña)",Pamplona/Iruña
+"COG.FORRAJES DE RIBAFORADA, S.L.",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Ribaforada)",Ribaforada
+CIUDAD AGROALIMENTARIA DE TUDELA S.L.U.,,false,"1 planta(s) de cogeneración, 10.0 MW (principal: Tudela)",Tudela
+"GALLEGA DE RESIDUOS GANADEROS, SA",,false,"1 planta(s) de cogeneración, 14.8 MW (principal: Sarreaus)",Sarreaus
+"C.F. DE 65,36 KW DIEGO ROBAINA SUAREZ, SL 768",,false,"1 planta(s) de solar FV, 2.2 MW (principal: Palmas de Gran Canaria, Las)","Palmas de Gran Canaria, Las"
+"NUEVA CERAMICA CAMPO, SL",,false,"1 planta(s) de cogeneración, 4.0 MW (principal: Sanxenxo)",Sanxenxo
+"CENTRAL HORTIFRUTICOLA OJA-TIRON, SLU",,false,"1 planta(s) de solar FV, 1.3 MW (principal: Bañares)",Bañares
+"ECOPARQUE DE LA RIOJA, S.L.",,false,"1 planta(s) de cogeneración, 2.1 MW (principal: Villamediana de Iregua)",Villamediana de Iregua
+"CENTRAL FOTOVOLTAICA PI065PJ-AIN ACTIVE, S.L.",,false,"1 planta(s) de solar FV, 13.3 MW (principal: Granadilla de Abona)",Granadilla de Abona
+"HUERTO FOTOVOLTAICO DE BAENA PRIMERO, SL",,false,"1 planta(s) de solar FV, 5.7 MW (principal: Cabezas de San Juan, Las)","Cabezas de San Juan, Las"
+"ALEUZARAM SOLARES, SL",,false,"1 planta(s) de solar FV, 1.2 MW (principal: Carmona)",Carmona
+H.S.F. LA CAMPIÑA-BOCHORNO S.L.,,false,"1 planta(s) de solar FV, 0.9 MW (principal: Écija)",Écija
+"PARQUE EÓLICO SAN PEDRO DE ALACÓN DE 39,9 MW DE ENEL GREEN POWER, SL EN ALACÓN Y MUNIESA (TERUEL)",,false,"1 planta(s) de eólica, 39.9 MW (principal: Alacón)",Alacón
+"PARQUE EÓLICO SIERRA DE ORICHE DE 13,86 MW DE ENEL GREEN POWER ESPAÑA, SLU EN TTMM DE ALLUEVA Y ANADÓN (TERUEL)",,false,"1 planta(s) de eólica, 13.9 MW (principal: Allueva)",Allueva
+"PARQUE EÓLICO ALLUEVA DE 25,2 MW DE ENEL GREEN POWER ESPAÑA S.L.U., EN  ALLUEVA, FONFRÍA Y ANADÓN (TERUEL).",,false,"1 planta(s) de eólica, 25.2 MW (principal: Allueva)",Allueva
+"PE SIERRA COSTERA I DE 48,9 MW DE ENEL GREEN POWER ESPAÑA S.L. EN RILLO, CAÑADA VELLIDA, FUENTES CALIENTES Y MEZQUITA DE JARQUE (TERUEL)",,false,"1 planta(s) de eólica, 48.9 MW (principal: Cañada Vellida)",Cañada Vellida
+FOTOVOLTAICA Nº 1 DE 7 DE 20 KW DE ADEM ENERGY SL EN CELLA,,false,"1 planta(s) de solar FV, 0.6 MW (principal: Cella)",Cella
+"PARQUE EÓLICO SIERRA PELARDA DE 14,4 MW DE ENEL GREEN POWER ESPAÑA, SLU EN FONFRÍA, ANADÓN  Y ALLUEVA (TERUEL)",,false,"1 planta(s) de eólica, 14.4 MW (principal: Fonfría)",Fonfría
+"PARQUE EÓLICO MONFORTE II DE 22,8 MW DE FUERZAS ENERGÉTICAS DEL SUR DE EUROPA VIII, SL EN LOSCOS (TERUEL)",,false,"1 planta(s) de eólica, 22.8 MW (principal: Loscos)",Loscos
+"PARQUE EÓLICO MONFORTE I DE 49,4 MW DE FUERZAS ENERGÉTICAS DEL SUR DE EUROPA VII, SL EN MONFORTE DE MOYUELA Y LOSCOS (TERUEL)",,false,"2 planta(s) de eólica, 49.4 MW (principal: Monforte de Moyuela)",Monforte de Moyuela
+"PARQUE EÓLICO FARLÁN DE 41,4 MW DE PARQUE EÓLICO FARLÁN, SL EN MUNIESA (TERUEL)",,false,"1 planta(s) de eólica, 88.2 MW (principal: Muniesa)",Muniesa
+"PLANTA FOTOVOLTAICA ESPLENDOR SOLAR DE 49,8663 MW DE ESPLENDOR SOLAR, S.L. EN SAMPER DE CALANDA (TERUEL)",,false,"1 planta(s) de solar FV, 149.6 MW (principal: Samper de Calanda)",Samper de Calanda
+"PARQUE EÓLICO SAN AGUSTÍN DE 34,65 MW DE GAS NATURAL WIND 4 SL EN AZAILA / ALMOCHUEL / VINACEITE (TERUEL Y ZARAGOZA)",,false,"1 planta(s) de eólica, 34.6 MW (principal: Vinaceite)",Vinaceite
+"HIERROS Y TRANSFORMADOS, S.A.",,false,"1 planta(s) de solar FV, 1.5 MW (principal: Quintanar de la Orden)",Quintanar de la Orden
+"FINALTAIR ENERGIA, S.A.",,false,"1 planta(s) de cogeneración, 8.9 MW (principal: Albuixech)",Albuixech
+"ALBALATE E HIJOS, SL-PLANTA 27",,false,"1 planta(s) de solar FV, 2.1 MW (principal: Alcublas)",Alcublas
+S.A.T. CITRICOS VALENCIANOS,,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Alcúdia, l')","Alcúdia, l'"
+"HUERTA SOLAR BONSOL, S.L.U.",,false,"1 planta(s) de solar FV, 10.0 MW (principal: Alfarrasí)",Alfarrasí
+"COOPERATIVA AGRICOLA SANT MARC DE XERT, COOP. V.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Algemesí)",Algemesí
+"IDAE-AGROVERT, S.L.",,false,"1 planta(s) de cogeneración, 2.2 MW (principal: Almàssera)",Almàssera
+"INDUSTRIAL PARK BUILDINGS, SL",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Almussafes)",Almussafes
+"ROQUETTE LAISA ESPAÑA, S.A.",,false,"1 planta(s) de cogeneración, 18.6 MW (principal: Benifaió)",Benifaió
+"CAMPO SECO, SL",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Beniparrell)",Beniparrell
+"MARTINEZ  LORIENTE, S.A.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Buñol)",Buñol
+"PLATOS TRADICIONALES, S.A.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Buñol)",Buñol
+"COOPERATIVA DEL CAMP DE VILANOVA DE CASTELLO, COOP. V.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Castelló)",Castelló
+"CAUDETE DE LAS FUENTES SOLAR 2, S.L.",,false,"1 planta(s) de solar FV, 0.7 MW (principal: Caudete de las Fuentes)",Caudete de las Fuentes
+"DERIVADOS DEL COLAGENO, S.A. (DERCOSA)",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Cheste)",Cheste
+"AYMARA ENERGIA, S.L.",,false,"1 planta(s) de solar FV, 1.0 MW (principal: Jarafuel)",Jarafuel
+COOPERATIVA AGRICOLA DEL MARQUESADO COOP.V.,,false,"1 planta(s) de solar FV, 0.6 MW (principal: Llombai)",Llombai
+"CERRAJERIA CALVO, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Massamagrell)",Massamagrell
+"KANUI ENERGIA, S.L.U.",,false,"1 planta(s) de cogeneración, 1.9 MW (principal: Montaverner)",Montaverner
+"DESPOBLATS D'ALEDUA, S.L",,false,"1 planta(s) de solar FV, 2.5 MW (principal: Otos)",Otos
+"VIVEROS DEVADILLO, S.L.",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Picassent)",Picassent
+"TRANSFORMACION DE MATERIA VEGETAL, S.L. -TRAMAVE-",,false,"1 planta(s) de cogeneración, 0.5 MW (principal: Picassent)",Picassent
+"ELECTRODOMESTICS NARVI II, S.L.",,false,"1 planta(s) de solar FV, 0.9 MW (principal: Picassent)",Picassent
+"ROS CASARES RRE MEDIOAMBIENTAL, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Puig de Santa María, el)","Puig de Santa María, el"
+"CELESTE TRADE, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Quartell)",Quartell
+"PATATAS AGUILAR, S.A.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Riba-roja de Túria)",Riba-roja de Túria
+"ENERGIAS CARMEN CANO, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Riba-roja de Túria)",Riba-roja de Túria
+"GREENMED, S.L.",,false,"2 planta(s) de solar FV, 1.4 MW (principal: Sollana)",Sollana
+"WOC FOTOVOLTAICA ESPAÑA PROYECTO SOLLANA, S.L.",,false,"2 planta(s) de solar FV, 2.3 MW (principal: Sollana)",Sollana
+"FIV-ONDULADOS, S.L.",,false,"1 planta(s) de cogeneración, 5.2 MW (principal: Tavernes de la Valldigna)",Tavernes de la Valldigna
+"MALET RUSTICAS, S.L.",,false,"1 planta(s) de solar FV, 0.5 MW (principal: Tavernes de la Valldigna)",Tavernes de la Valldigna
+"TUEJASOL DOCE, S.L.",,false,"1 planta(s) de solar FV, 2.0 MW (principal: Tuéjar)",Tuéjar
+"CIUDAD DE LAS ARTES Y LAS CIENCIAS, S.A.",,false,"1 planta(s) de cogeneración, 3.9 MW (principal: València)",València
+"COGENERACIÓN DE 1 MW EN JUAN Y JUAN INDUSTRIAL, S.L.U.",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Vilallonga/Villalonga)",Vilallonga/Villalonga
+"COMSA EMTE INVERSIONES SOLARES, S.L.",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Vilallonga/Villalonga)",Vilallonga/Villalonga
+"SII, SL, HSF-XI",,false,"1 planta(s) de solar FV, 1.4 MW (principal: Valoria la Buena)",Valoria la Buena
+"PARQUE EÓLICO AGÓN DE 8,93 MW DE CARRERAS ENERGÍAS RENOVABLES S.L EN AGÓN Y MAGALLÓN (ZARAGOZA)",,false,"1 planta(s) de eólica, 29.6 MW (principal: Agón)",Agón
+"PARQUE EÓLICO EL SASO (II FASE) DE 10 MW DE DESARROLLO EÓLICO LAS MAJAS IX, SL EN AGUILÓN Y HERRERA DE LOS NAVARROS (ZARAGOZA)",,false,"1 planta(s) de eólica, 10.0 MW (principal: Aguilón)",Aguilón
+"PARQUE EÓLICO CAÑACOLOMA DE 20,98 MW DE CBA EÓLICA SLU EN AGUILÓN (ZARAGOZA)",,false,"1 planta(s) de eólica, 21.0 MW (principal: Aguilón)",Aguilón
+"PARQUE EÓLICO EL SASO DE 17,55 MW DE EÓLICA EL SASO, S.L EN AZUARA Y HERRERA DE LOS NAVARRROS (ZARAGOZA)",,false,"1 planta(s) de eólica, 17.6 MW (principal: Azuara)",Azuara
+"PARQUE EÓLICO LAS MAJAS II DE 33 MW DE DESARROLLO EÓLICO LAS MAJAS IV, SL. EN  T.M. DE AGUILÓN, AZUARA Y FUENDETODOS (ZARAGOZA)",,false,"3 planta(s) de eólica, 101.6 MW (principal: Azuara)",Azuara
+"PARQUE EÓLICO LAS MAJAS III DE 33 MW DE DESARROLLO EÓLICO LAS MAJAS V, SL. EN T.M. AGUILÓN, FUENDETODOS Y AZUARA (ZARAGOZA)",,false,"1 planta(s) de eólica, 33.0 MW (principal: Azuara)",Azuara
+"PARQUE EÓLICO EL PRADILLO DE 22,5 MW DE IBERJALÓN, S.A. EN AGÓN, BORJA Y FRÉSCANO (ZARAGOZA)",,false,"1 planta(s) de eólica, 22.5 MW (principal: Borja)",Borja
+PARQUE EÓLICO LA ESTANCA DE 24 MW DE BOSA DEL EBRO SL EN BORJA / FRÉSCANO / MALLÉN (ZARAGOZA),,false,"1 planta(s) de eólica, 24.0 MW (principal: Borja)",Borja
+"PLANTA FOTOVOLTAICA EL ROBLEDO DE 49,8663 MW DE EL ROBLEDO EÓLICA, S.L. EN CHIPRANA (ZARAGOZA)",,false,"1 planta(s) de solar FV, 199.5 MW (principal: Chiprana)",Chiprana
+"FV IGNIS SOLAR UNO DE 49,865 MW DE IGNIS SOLAR UNO, S.L. EN ESCATRÓN",,false,"1 planta(s) de solar FV, 245.0 MW (principal: Escatrón)",Escatrón
+"PLANTA FOTOVOLTAICA ESCARNES SOLAR DE 40,159 MW DE ESCARNES SOLAR, S.L EN ESCATRÓN",,false,"1 planta(s) de solar FV, 130.2 MW (principal: Escatrón)",Escatrón
+"PARQUE EÓLICO FRÉSCANO DE 24 MW DE GAS NATURAL WIND 4, SLU EN FRÉSCANO Y AGÓN (ZARAGOZA)",,false,"1 planta(s) de eólica, 23.9 MW (principal: Fréscano)",Fréscano
+"PARQUE EÓLICO EL CAMPO DE 19,8 MW DE ENEL GREEN POWER, SLU EN FRÉSCANO, BORJA Y MALLÉN",,false,"1 planta(s) de eólica, 19.8 MW (principal: Fréscano)",Fréscano
+"PARQUE EÓLICO EL LLANO DE 49,95 MW DE MOLINOS DEL EBRO SA EN RUEDA DE JALÓN (ZARAGOZA)",,false,"3 planta(s) de eólica, 145.9 MW (principal: Fuendejalón)",Fuendejalón
+"PARQUE EÓLICO LOMA GORDA DE 23,925 MW DE TAUSTE ENERGÍA DISTRIBUIDA, SL EN FUENDETODOS (ZARAGOZA)",,false,"1 planta(s) de eólica, 23.9 MW (principal: Fuendetodos)",Fuendetodos
+"PARQUE EÓLICO RODÉN DE 6 MW DE EOLEXTREM DESARROLLOS, SL (ANTES DE OPERACIÓN Y MANTENIMIENTO DE MINICENTRALES HIDRÁULICAS, S.A) EN FUENTES DE EBRO (ZARAGOZA)",,false,"1 planta(s) de eólica, 7.2 MW (principal: Fuentes de Ebro)",Fuentes de Ebro
+"PARQUE EÓLICO LA NAVA DE 17,16 MW EN GALLUR Y MAGALLÓN DE 8 METROS POR SEGUNDO, SL",,false,"1 planta(s) de eólica, 17.2 MW (principal: Gallur)",Gallur
+PARQUE EÓLICO LOS CIERZOS DE 15 MW DE ENERGÍAS EÓLICAS Y ECOLÓGICAS 53  SL EN GALLUR/MAGALLÓN (ZARAGOZA),,false,"1 planta(s) de eólica, 15.0 MW (principal: Gallur)",Gallur
+"PARQUE EÓLICO SIERRA DE LUNA DE 17,55 MW DE PARQUE EÓLICO SIERRA DE LUNA, S.L EN HERRERA DE LOS NAVARROS (ZARAGOZA)",,false,"1 planta(s) de eólica, 17.6 MW (principal: Herrera de los Navarros)",Herrera de los Navarros
+"PARQUE EÓLICO LA RINCONADA DE 30 MW DE SOCIEDAD EÓLICA CORRALES DE HERRERA SLU EN HERRERA DE LOS NAVARROS, AGUILÓN Y AZUARA (ZARAGOZA)",,false,"1 planta(s) de eólica, 30.0 MW (principal: Herrera de los Navarros)",Herrera de los Navarros
+"PARQUE EÓLICO EL SOTILLO DE 14,975 MW DE SOCIEDAD EÓLICA Y ECOLÓGICA ARAGONESA 53 SL EN LUMPIAQUE (ZARAGOZA)",,false,"1 planta(s) de eólica, 26.9 MW (principal: Lumpiaque)",Lumpiaque
+"PARQUE EÓLICO MONLORA II DE 49,5 MW DE FUERZAS ENERGÉTICAS SUR DE EUROPA IX, SL EN LUNA Y SIERRA DE LUNA (ZARAGOZA)",,false,"1 planta(s) de eólica, 49.5 MW (principal: Luna)",Luna
+"PARQUE EÓLICO MONLORA I DE 49,5 MW (PARCIAL – PRIMERA FASE DE 15,216 MW) DE GENERACIONES RENOVABLES DEL GÁLLEGO, SL. EN LUNA (ZARAGOZA)",,false,"1 planta(s) de eólica, 49.5 MW (principal: Luna)",Luna
+"PARQUE EÓLICO SANTO DOMINGO DE LUNA DE 29,865 MW DE EXPLOTACIONES EÓLICAS SANTO DOMINGO DE LUNA, SA EN LUNA, LAS PEDROSAS Y SIERRA DE LUNA (ZARAGOZA)",,false,"1 planta(s) de eólica, 29.9 MW (principal: Luna)",Luna
+"PARQUE EÓLICO PEDROLA DE 20,79 MW DE MONCAYO FORESTAL SL EN PEDROLA (ZARAGOZA)",,false,"1 planta(s) de eólica, 20.8 MW (principal: Pedrola)",Pedrola
+"FOTOVOLTAICA DE 3,7 MW DE SOLAR GLOBAL INVESTMENT PEDROLA 1 S. L.",,false,"1 planta(s) de solar FV, 3.7 MW (principal: Pedrola)",Pedrola
+"FV SOBRE TEJADO DE 2 MW DE INVERSIONES COLECTIVAS EN ENERGÍAS RENOVABLES I, S.L.",,false,"1 planta(s) de solar FV, 2.0 MW (principal: Pedrola)",Pedrola
+"PARQUE EÓLICO MONLORA IV DE 21,6 MW DE FUERZAS ENERGÉTICAS DEL SUR DE EUROPA XVI, SL. EN LAS PEDROSAS Y SIERRA DE LUNA.",,false,"1 planta(s) de eólica, 51.6 MW (principal: Pedrosas, Las)","Pedrosas, Las"
+"PARQUE EÓLICO COSCOJAR II DE 49,7 MW DE EÓLICAS EL COSCOJAR, S.L. EN PLASENCIA DE JALÓN Y PEDROLA (ZARAGOZA)",,false,"1 planta(s) de eólica, 64.7 MW (principal: Plasencia de Jalón)",Plasencia de Jalón
+"PLANTA FOTOVOLTAICA PLASENCIA SOLAR II DE 7,196 MW DE SOLAVANTI 2, SL EN TM PLASENCIA DE JALÓN (ZARAGOZA)",,false,"2 planta(s) de solar FV, 11.2 MW (principal: Plasencia de Jalón)",Plasencia de Jalón
+"AGRUPACION HUERTA SOLAR, SALILLAS 2",,false,"1 planta(s) de solar FV, 0.6 MW (principal: Salillas de Jalón)",Salillas de Jalón
+PARQUE EÓLICO LA SARDA DE 30 MW DE EÓLICA SOSTENIBLE DEL GÁLLEGO SL EN SIERRA DE LUNA (ZARAGOZA),,false,"1 planta(s) de eólica, 30.0 MW (principal: Sierra de Luna)",Sierra de Luna
+"PARQUE EÓLICO CAMPOLIVA I DE 35,99 MW DE SISTEMAS ENERGÉTICOS CAMPOLIVA, SAU EN VILLAMAYOR DE GÁLLEGO Y ALFAJARÍN (ZARAGOZA)",,false,"1 planta(s) de eólica, 110.0 MW (principal: Villamayor de Gállego)",Villamayor de Gállego
+"CENTRAL DE COGENERACIÓN DE FMC FORET, S.A. (FOREL)",,false,"1 planta(s) de cogeneración, 5.3 MW (principal: Zaida, La)","Zaida, La"
+"CENTRAL COG. 1 MW DE ROLABO OUTSOURCING, S.L.",,false,"1 planta(s) de cogeneración, 1.0 MW (principal: Zaragoza)",Zaragoza
+"PLANTA FOTOVOLTAICA RIBAGRANDE DE 49,8663 MW DE RIBAGRANDE ENERGÍA, S.L. EN CHIPRANA (ZARAGOZA)",,false,"1 planta(s) de solar FV, 9.9 MW (principal: Zaragoza)",Zaragoza

@@ -798,12 +798,12 @@
   "cnae": "2611",
   "sistema": "chip",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 10,
   "esp_curada": 0,
   "extr_planta": 0,
-  "extr": 10,
+  "extr": 0,
   "total": 10,
-  "semaforo": "hueco"
+  "semaforo": "cubierto"
  },
  {
   "id": "chip_ip",
@@ -824,12 +824,12 @@
   "cnae": "2611",
   "sistema": "chip",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 4,
   "esp_curada": 0,
   "extr_planta": 0,
-  "extr": 4,
+  "extr": 0,
   "total": 4,
-  "semaforo": "hueco"
+  "semaforo": "cubierto"
  },
  {
   "id": "chip_oblea",
@@ -876,12 +876,12 @@
   "cnae": "2011",
   "sistema": "chip",
   "dependencia_exterior": false,
-  "esp_verif": 0,
+  "esp_verif": 1,
   "esp_curada": 0,
   "extr_planta": 0,
-  "extr": 4,
+  "extr": 3,
   "total": 4,
-  "semaforo": "hueco"
+  "semaforo": "cubierto"
  },
  {
   "id": "chip_pkg",

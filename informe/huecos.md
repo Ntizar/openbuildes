@@ -104,17 +104,17 @@ Semáforo: cubierto (española verificada) · capacidad_local (filial/planta ext
 ## Cadena del chip (transversal)
 | Segmento | CNAE | Esp.verif | Esp.cur | Extr.planta | Total | Semáforo |
 |---|---|---|---|---|---|---|
-| Diseño / fabless | 2611 | 0 | 0 | 0 | 10 | hueco |
+| Diseño / fabless | 2611 | 10 | 0 | 0 | 10 | cubierto |
 | IP / cores | 2611 | 0 | 0 | 0 | 2 | hueco |
-| Fotónica integrada | 2611 | 0 | 0 | 0 | 4 | hueco |
+| Fotónica integrada | 2611 | 4 | 0 | 0 | 4 | cubierto |
 | Obleas / sustratos | 2013 | 0 | 0 | 1 | 3 | dependencia_exterior |
 | Fab / foundry | 2611 | 0 | 0 | 0 | 4 | dependencia_exterior |
 | Litografía / equipos | 2899 | 0 | 0 | 0 | 3 | dependencia_exterior |
-| Químicos / gases | 2011 | 0 | 0 | 0 | 4 | hueco |
+| Químicos / gases | 2011 | 1 | 0 | 0 | 4 | cubierto |
 | Packaging / test | 2611 | 0 | 0 | 0 | 3 | dependencia_exterior |
 | EDA / software | 6201 | 0 | 0 | 0 | 3 | dependencia_exterior |
 
-## Dónde nos falta (43 segmentos)
+## Dónde nos falta (40 segmentos)
 - **Ciclo combinado / gas** (Generación eléctrica) → sin_datos
 - **Nuclear** (Generación eléctrica) → sin_datos
 - **Almacenamiento / baterías** (Generación eléctrica) → sin_datos
@@ -149,12 +149,9 @@ Semáforo: cubierto (española verificada) · capacidad_local (filial/planta ext
 - **Instalación / tendido** (Red óptica) → sin_datos
 - **Puntos neutros / IX** (Red óptica) → sin_datos
 - **Enterprise / on-prem** (Demanda y offtake) → sin_datos
-- **Diseño / fabless** (Cadena del chip (transversal)) → hueco
 - **IP / cores** (Cadena del chip (transversal)) → hueco
-- **Fotónica integrada** (Cadena del chip (transversal)) → hueco
 - **Obleas / sustratos** (Cadena del chip (transversal)) → dependencia_exterior
 - **Fab / foundry** (Cadena del chip (transversal)) → dependencia_exterior
 - **Litografía / equipos** (Cadena del chip (transversal)) → dependencia_exterior
-- **Químicos / gases** (Cadena del chip (transversal)) → hueco
 - **Packaging / test** (Cadena del chip (transversal)) → dependencia_exterior
 - **EDA / software** (Cadena del chip (transversal)) → dependencia_exterior

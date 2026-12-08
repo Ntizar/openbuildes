@@ -1,0 +1,142 @@
+{
+ "webs_ok": 120,
+ "webs_total": 154,
+ "fails": [
+  [
+   "Cobra",
+   "https://www.cobraservicios.com"
+  ],
+  [
+   "Megasa",
+   "https://www.megasa.es"
+  ],
+  [
+   "Acería Compacta de Bizkaia",
+   "https://www.acbizkaia.com"
+  ],
+  [
+   "ABB España",
+   "https://new.abb.com/es"
+  ],
+  [
+   "Siemens España",
+   "https://www.siemens.com/es"
+  ],
+  [
+   "Himoinsa",
+   "https://www.himoinsa.com"
+  ],
+  [
+   "Capital Energy",
+   "https://www.capitalenergy.es"
+  ],
+  [
+   "Forestalia",
+   "https://www.forestalia.es"
+  ],
+  [
+   "Coxabengoa",
+   "https://www.coxabengoa.com"
+  ],
+  [
+   "Grenergy",
+   "https://www.grenergy.es"
+  ],
+  [
+   "Solaria",
+   "https://www.solariagroup.com"
+  ],
+  [
+   "Eurona",
+   "https://www.eurona.com"
+  ],
+  [
+   "Altecom",
+   "https://www.altecom.net"
+  ],
+  [
+   "HPE",
+   "https://www.hpe.com"
+  ],
+  [
+   "Rittal España",
+   "https://www.rittal.com/es"
+  ],
+  [
+   "Holaluz",
+   "https://www.holaluz.com"
+  ],
+  [
+   "Air Liquide España",
+   "https://www.airliquide.es"
+  ],
+  [
+   "AMD",
+   "https://www.amd.com"
+  ],
+  [
+   "Openchip",
+   "https://openchip.eu"
+  ],
+  [
+   "Semidynamics",
+   "https://semidynamics.com"
+  ],
+  [
+   "Maxwell Applied Technologies",
+   "https://www.maxwell-at.com"
+  ],
+  [
+   "Derivados del Flúor",
+   "https://www.derivadosdelfluor.com"
+  ],
+  [
+   "Odin Solutions",
+   "https://www.odinsolutions.es"
+  ],
+  [
+   "DATA4",
+   "https://www.data4.com"
+  ],
+  [
+   "Merlin Edged",
+   "https://www.merlinedged.com"
+  ],
+  [
+   "NTT DATA",
+   "https://www.nttdata.com"
+  ],
+  [
+   "DayOne",
+   "https://www.dayonedc.com"
+  ],
+  [
+   "IMDC",
+   "https://www.infrastructuremasons.org"
+  ],
+  [
+   "Quark (Sener Group)",
+   "https://www.quark.es"
+  ],
+  [
+   "Grupo Aire",
+   "https://www.grupoaire.com"
+  ],
+  [
+   "Walhalla",
+   "https://www.walhalla.es"
+  ],
+  [
+   "Vaultica",
+   "https://www.vaultica.com"
+  ],
+  [
+   "Apto",
+   "https://www.apto.es"
+  ],
+  [
+   "Kumo Networks",
+   "https://www.kumonetworks.com"
+  ]
+ ]
+}

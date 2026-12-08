@@ -1,17 +1,17 @@
 nombre,sistema,segmento,fuente,verificado,espanola,sede
-Openchip,chip,chip_dis,true,true,Barcelona,planderecuperacion.gob.es SETT
-Semidynamics,chip,chip_dis,true,true,Barcelona,mintur PERTE Chip 1ª
-KDPOF,chip,chip_fot,true,true,Madrid,mintur PERTE Chip
-Innova IRV Microelectronics,chip,chip_dis,true,true,Madrid,ametic IPCEI ME-TC
-DAS Photonics,chip,chip_fot,true,true,Valencia,ametic IPCEI
-iPronics,chip,chip_fot,true,true,Valencia,mintur 2ª conv
-VLC Photonics,chip,chip_fot,true,true,Valencia,mintur 2ª conv
-Wooptix,chip,chip_dis,true,true,S.C. Tenerife,mintur 2ª conv
-Diamond Foundry,chip,chip_oblea,true,true,Trujillo/Zaragoza,planderecupeacion SETT
-Ideaded,chip,chip_dis,true,true,Viladecans,planderecupeacion SETT
-Quantix Edge Security,chip,chip_dis,true,true,Murcia,planderecupeacion SETT
-Sensing & Control Systems,chip,chip_dis,true,true,Barcelona,mintur 2ª conv
-Maxwell Applied Technologies,chip,chip_dis,true,true,A Coruña,mintur 2ª conv
-Vodafone Intelligent Solutions,chip,chip_dis,true,true,Málaga,mintur 2ª conv
-Derivados del Flúor,chip,chip_quim,true,true,,ametic IPCEI
-Odin Solutions,chip,chip_dis,true,true,Murcia,planderecupeacion SETT
+Openchip,chip,chip_dis,planderecupeacion.gob.es SETT,true,true,Barcelona
+Semidynamics,chip,chip_dis,mintur.gob.es PERTE Chip 1ª,true,true,Barcelona
+KDPOF,chip,chip_fot,mintur.gob.es PERTE Chip,true,true,Madrid
+Innova IRV Microelectronics,chip,chip_dis,ametic.es IPCEI ME-TC,true,true,Madrid
+DAS Photonics,chip,chip_fot,ametic.es IPCEI,true,true,Valencia
+iPronics,chip,chip_fot,mintur.gob.es 2ª conv,true,true,Valencia
+VLC Photonics,chip,chip_fot,mintur.gob.es 2ª conv,true,true,Valencia
+Wooptix,chip,chip_dis,mintur.gob.es 2ª conv,true,true,S.C. Tenerife
+Diamond Foundry,chip,chip_oblea,planderecupeacion.gob.es SETT,true,false,Trujillo/Zaragoza
+Ideaded,chip,chip_dis,planderecupeacion.gob.es SETT,true,true,Viladecans
+Quantix Edge Security,chip,chip_dis,planderecupeacion.gob.es SETT,true,true,Murcia
+Sensing & Control Systems,chip,chip_dis,mintur.gob.es 2ª conv,true,true,Barcelona
+Maxwell Applied Technologies,chip,chip_dis,mintur.gob.es 2ª conv,true,true,A Coruña
+Vodafone Intelligent Solutions,chip,chip_dis,mintur.gob.es 2ª conv,true,true,Málaga
+Derivados del Flúor,chip,chip_quim,ametic.es IPCEI,true,true,
+Odin Solutions,chip,chip_dis,planderecupeacion.gob.es SETT,true,true,Murcia
