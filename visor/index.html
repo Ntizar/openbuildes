@@ -98,7 +98,7 @@ function render(){
  document.querySelector("#tbl tbody").innerHTML=emp.slice(0,600).map(e=>{const s=segmap[e.segmento];
   return `<tr><td>${e.nombre}${e.sede?` <span class="tag">${e.sede}</span>`:""}</td><td>${s.nombre}</td><td>${D.sistemas[s.sistema]}</td><td>${e.espanola?'<span class="tag es">ES</span>':'<span class="tag">extr.</span>'}${e.nota?` <span class="tag">${e.nota}</span>`:""}</td><td>${e.verificado?'<span class="tag v">✓</span>':'<span class="tag">cur.</span>'}</td><td style="color:var(--muted);font-size:11.5px">${e.fuente}</td></tr>`;
  }).join("");
- document.getElementById("count").textContent=`${emp.length} empresas · ${segs.length} segmentos mostrados`+(emp.length>600?" (tabla limitada a 600)":"");
+ const uq=new Set(emp.map(e=>e.nombre)).size;document.getElementById("count").textContent=`${uq} empresas · ${emp.length} vínculos · ${segs.length} segmentos`+(emp.length>600?" (tabla limitada a 600 filas)":"");
  // huecos
  const h=D.segmentos.filter(s=>["hueco","sin_datos","dependencia_exterior"].includes(s.semaforo)&&(!fs||s.sistema===fs));
  document.getElementById("huecos-t").textContent=`Dónde nos falta (${h.length} segmentos)`;
