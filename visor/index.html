@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenBuildES · mapa abierto de capacidades</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
+--cubierto:#238636;--parcial:#9e6a03;--local:#1f6feb;--hueco:#da3633;--sindatos:#484f58;--depend:#8957e5;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:22px 26px;border-bottom:1px solid var(--border)}
+h1{margin:0;font-size:22px}h1 span{color:var(--accent)}
+.sub{color:var(--muted);font-size:13px;margin-top:4px}
+.wrap{padding:20px 26px;max-width:1280px;margin:0 auto}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.badge{padding:4px 11px;border-radius:20px;font-size:12.5px;font-weight:600;color:#fff}
+.b-cubierto{background:var(--cubierto)}.b-parcial{background:var(--parcial)}.b-capacidad_local{background:var(--local)}
+.b-hueco{background:var(--hueco)}.b-sin_datos{background:var(--sindatos)}.b-dependencia_exterior{background:var(--depend)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+input,select{background:var(--card);border:1px solid var(--border);color:var(--fg);padding:8px 12px;border-radius:8px;font-size:14px}
+input{flex:1;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.sys{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sys h3{margin:0 0 10px;font-size:15px;display:flex;justify-content:space-between}
+.sys h3 small{color:var(--muted);font-weight:400}
+.seg{display:flex;align-items:center;gap:8px;padding:5px 7px;border-radius:7px;cursor:pointer;font-size:13px}
+.seg:hover{background:#21262d}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.d-cubierto{background:var(--cubierto)}.d-parcial{background:var(--parcial)}.d-capacidad_local{background:var(--local)}
+.d-hueco{background:var(--hueco)}.d-sin_datos{background:var(--sindatos)}.d-dependencia_exterior{background:var(--depend)}
+.seg .nm{flex:1}.seg .ct{color:var(--muted);font-size:11.5px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--bg)}
+tr:hover td{background:#161b22}
+.tag{font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted)}
+.tag.v{color:#3fb950;border-color:#238636}.tag.es{color:#58a6ff;border-color:#1f6feb}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-top:20px}
+.panel h2{margin:0 0 10px;font-size:16px}
+.hueco-item{padding:4px 0;font-size:13px;border-bottom:1px solid #21262d}
+footer{color:var(--muted);font-size:12px;padding:20px 26px;border-top:1px solid var(--border);margin-top:24px}
+a{color:var(--accent)}
+.count{color:var(--muted);font-size:13px;margin:8px 0}
+@media(max-width:640px){.wrap{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Open<span>Build</span>ES · mapa abierto de capacidades</h1>
+<div class="sub">¿Qué empresas españolas hay para construir un país — y qué nos falta? · v0.1 · réplica abierta del mapa de la cadena de suministro de datacenters de IA (9 sistemas) + capa chip transversal</div>
+</header>
+<div class="wrap">
+<div class="badges" id="badges"></div>
+<div class="controls">
+<input id="q" placeholder="Buscar empresa, segmento o CNAE…">
+<select id="fsys"><option value="">Todos los sistemas</option></select>
+<select id="fsem"><option value="">Todos los semáforos</option><option>cubierto</option><option>parcial</option><option>capacidad_local</option><option>hueco</option><option>sin_datos</option><option>dependencia_exterior</option></select>
+</div>
+<div class="count" id="count"></div>
+<div class="grid" id="grid"></div>
+<div class="panel"><h2>Tabla de empresas</h2><div style="overflow:auto;max-height:460px"><table id="tbl"><thead><tr><th>Empresa</th><th>Segmento</th><th>Sistema</th><th>Origen</th><th>Verif.</th><th>Fuente</th></tr></thead><tbody></tbody></table></div></div>
+<div class="panel"><h2 id="huecos-t">Dónde nos falta</h2><div id="huecos"></div></div>
+</div>
+<footer>
+<strong>Cómo se lee:</strong> cubierto = empresa española verificada en fuente pública · parcial = española de curaduría pendiente de verificar · capacidad_local = filial/planta extranjera con producción en España · hueco = solo extranjeras sin planta · sin_datos = segmento aún no curado (NO es hueco confirmado) · dependencia_exterior = dependencia estructural (litografía, fab, GPU, EDA, obleas, packaging).<br>
+<strong>Fuentes:</strong> SpainDC (socios públicos), PERTE Chip / IPCEI / SETT / AMETIC (mintur.gob.es, planderecupeacion.gob.es), REE esios vía OpenInfraES, curaduría de conocimiento público. Código MIT · datos CC-BY 4.0 con atribución por fuente.<br>
+<strong>Límites v0.1:</strong> 70 de ~132 segmentos; el censo completo de empresas españolas no es open data (DIRCE sin microdatos, Registro Mercantil de pago). Esto es un mapa de capacidades curado, no un censo. Hermano de <a href="https://github.com/Ntizar/OpenInfraES">OpenInfraES</a> (activos físicos ↔ empresas).
+</footer>
+<script>
+const SEM=["cubierto","parcial","capacidad_local","hueco","sin_datos","dependencia_exterior"];
+const SEML={cubierto:"Cubierto",parcial:"Parcial",capacidad_local:"Capacidad local",hueco:"Hueco",sin_datos:"Sin datos",dependencia_exterior:"Dependencia exterior"};
+let D=null;
+fetch("datos.json").then(r=>r.json()).then(d=>{D=d;init()}).catch(e=>{document.getElementById("count").textContent="No se pudo cargar datos.json ("+e+"). Sirve esta carpeta por HTTP.";});
+function init(){
+ const sist=D.sistemas, segs=D.segmentos, emp=D.empresas;
+ const cnt={};SEM.forEach(s=>cnt[s]=0);segs.forEach(s=>cnt[s.semaforo]++);
+ document.getElementById("badges").innerHTML=SEM.map(s=>`<span class="badge b-${s}">${SEML[s]}: ${cnt[s]}</span>`).join("")+`<span class="badge" style="background:#30363d">${D.totales.empresas} empresas · ${D.totales.segmentos} segmentos</span>`;
+ const fs=document.getElementById("fsys");Object.entries(sist).forEach(([k,v])=>fs.add(new Option(v,k)));
+ render();
+ ["q","fsys","fsem"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+}
+function render(){
+ const q=document.getElementById("q").value.toLowerCase(),fs=document.getElementById("fsys").value,fsem=document.getElementById("fsem").value;
+ const segs=D.segmentos.filter(s=>(!fs||s.sistema===fs)&&(!fsem||s.semaforo===fsem));
+ const segmap={};D.segmentos.forEach(s=>segmap[s.id]=s);
+ const emp=D.empresas.filter(e=>{const s=segmap[e.segmento];return s&&(!fs||s.sistema===fs)&&(!fsem||s.semaforo===fsem)&&(!q||(e.nombre+" "+s.nombre+" "+s.cnae+" "+(e.sede||"")).toLowerCase().includes(q));});
+ const empBySeg={};emp.forEach(e=>{(empBySeg[e.segmento]=empBySeg[e.segmento]||[]).push(e)});
+ // grid por sistema
+ const bySys={};segs.forEach(s=>{(bySys[s.sistema]=bySys[s.sistema]||[]).push(s)});
+ document.getElementById("grid").innerHTML=Object.entries(bySys).map(([sid,ss])=>{
+  ss.sort((a,b)=>SEM.indexOf(a.semaforo)-SEM.indexOf(b.semaforo));
+  return `<div class="sys"><h3>${D.sistemas[sid]}<small>${ss.length} seg</small></h3>`+ss.map(s=>{
+   const n=(empBySeg[s.id]||[]).length;
+   return `<div class="seg" title="${s.nombre} · CNAE ${s.cnae} · ${SEML[s.semaforo]}"><span class="dot d-${s.semaforo}"></span><span class="nm">${s.nombre}</span><span class="ct">${n} emp</span></div>`;
+  }).join("")+`</div>`;
+ }).join("");
+ // tabla
+ document.querySelector("#tbl tbody").innerHTML=emp.slice(0,600).map(e=>{const s=segmap[e.segmento];
+  return `<tr><td>${e.nombre}${e.sede?` <span class="tag">${e.sede}</span>`:""}</td><td>${s.nombre}</td><td>${D.sistemas[s.sistema]}</td><td>${e.espanola?'<span class="tag es">ES</span>':'<span class="tag">extr.</span>'}${e.nota?` <span class="tag">${e.nota}</span>`:""}</td><td>${e.verificado?'<span class="tag v">✓</span>':'<span class="tag">cur.</span>'}</td><td style="color:var(--muted);font-size:11.5px">${e.fuente}</td></tr>`;
+ }).join("");
+ document.getElementById("count").textContent=`${emp.length} empresas · ${segs.length} segmentos mostrados`+(emp.length>600?" (tabla limitada a 600)":"");
+ // huecos
+ const h=D.segmentos.filter(s=>["hueco","sin_datos","dependencia_exterior"].includes(s.semaforo)&&(!fs||s.sistema===fs));
+ document.getElementById("huecos-t").textContent=`Dónde nos falta (${h.length} segmentos)`;
+ document.getElementById("huecos").innerHTML=h.map(s=>`<div class="hueco-item"><span class="dot d-${s.semaforo}" style="display:inline-block;margin-right:7px"></span><strong>${s.nombre}</strong> · ${D.sistemas[s.sistema]} · <span style="color:var(--muted)">${SEML[s.semaforo]}${s.semaforo==="sin_datos"?" (pendiente de curar)":""}</span></div>`).join("")||'<div class="hueco-item">Ninguno en este filtro.</div>';
+}
+</script>
+</body>
+</html>

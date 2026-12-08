@@ -1,0 +1,507 @@
+{
+ "version": "0.1",
+ "sistemas": {
+  "generacion": "Generación eléctrica",
+  "red": "Transporte y red",
+  "electrico_dc": "Sistemas eléctricos del DC",
+  "racks": "Racks de IA",
+  "construccion": "Construcción",
+  "life_safety": "Life Safety",
+  "termica": "Gestión térmica",
+  "optica": "Red óptica",
+  "demanda": "Demanda y offtake",
+  "chip": "Cadena del chip (transversal)"
+ },
+ "segmentos": [
+  {
+   "id": "gen_solar",
+   "nombre": "Solar FV",
+   "cnae": "3519",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_eolica",
+   "nombre": "Eólica",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_ccgt",
+   "nombre": "Ciclo combinado / gas",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_nuclear",
+   "nombre": "Nuclear",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_hidro",
+   "nombre": "Hidráulica",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_cogen",
+   "nombre": "Cogeneración / biomasa",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_bess",
+   "nombre": "Almacenamiento / baterías",
+   "cnae": "2720",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "gen_ipp",
+   "nombre": "Promotores / IPP",
+   "cnae": "3511",
+   "sistema": "generacion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_tso",
+   "nombre": "Operador de red / TSO",
+   "cnae": "3512",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_dso",
+   "nombre": "Distribución / DSO",
+   "cnae": "3513",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_subest",
+   "nombre": "Subestaciones / transformación",
+   "cnae": "3512",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_trafo",
+   "nombre": "Transformadores de potencia",
+   "cnae": "2711",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_switch",
+   "nombre": "Aparamenta / switchgear",
+   "cnae": "2712",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_cable",
+   "nombre": "Cable / conductores",
+   "cnae": "2732",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_hvdc",
+   "nombre": "HVDC / electrónica de potencia",
+   "cnae": "2711",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "red_torres",
+   "nombre": "Torres / líneas",
+   "cnae": "4222",
+   "sistema": "red",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_ups",
+   "nombre": "UPS / SAI",
+   "cnae": "2711",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_gen",
+   "nombre": "Generadores / grupos electrógenos",
+   "cnae": "2811",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_bt",
+   "nombre": "Cuadros / distribución BT",
+   "cnae": "2712",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_busduct",
+   "nombre": "Busduct / canalizaciones",
+   "cnae": "2733",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_pdu",
+   "nombre": "PDU / rack power",
+   "cnae": "2712",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_epc",
+   "nombre": "Instalación eléctrica / EPC",
+   "cnae": "4321",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dc_prot",
+   "nombre": "Protecciones / relés",
+   "cnae": "2712",
+   "sistema": "electrico_dc",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_srv",
+   "nombre": "Servidores / OEM",
+   "cnae": "2620",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_gpu",
+   "nombre": "GPU / aceleradores",
+   "cnae": "2611",
+   "sistema": "racks",
+   "dependencia_exterior": true
+  },
+  {
+   "id": "rack_bast",
+   "nombre": "Racks / bastidores",
+   "cnae": "2599",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_cobre",
+   "nombre": "Cableado / cobre",
+   "cnae": "2732",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_trans",
+   "nombre": "Transceptores ópticos",
+   "cnae": "2611",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_int",
+   "nombre": "Integración / montaje",
+   "cnae": "4321",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "rack_mat",
+   "nombre": "Materiales / chasis",
+   "cnae": "2599",
+   "sistema": "racks",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_obra",
+   "nombre": "Obra civil / estructura",
+   "cnae": "4120",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_cemento",
+   "nombre": "Hormigón / cemento",
+   "cnae": "2351",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_acero",
+   "nombre": "Acero / estructura metálica",
+   "cnae": "2410",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_pilot",
+   "nombre": "Cimentaciones / pilotaje",
+   "cnae": "4313",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_env",
+   "nombre": "Envolvente / fachada",
+   "cnae": "4399",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_ing",
+   "nombre": "Ingeniería / diseño",
+   "cnae": "7112",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "con_pm",
+   "nombre": "Gestión de proyecto",
+   "cnae": "7112",
+   "sistema": "construccion",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "ls_det",
+   "nombre": "Detección / alarma incendios",
+   "cnae": "2630",
+   "sistema": "life_safety",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "ls_ext",
+   "nombre": "Extinción / rociadores",
+   "cnae": "4322",
+   "sistema": "life_safety",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "ls_gas",
+   "nombre": "Gas limpio / FM200",
+   "cnae": "2011",
+   "sistema": "life_safety",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "ls_cctv",
+   "nombre": "Seguridad física / CCTV",
+   "cnae": "8020",
+   "sistema": "life_safety",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "ls_rf",
+   "nombre": "Compartimentación / puertas RF",
+   "cnae": "2512",
+   "sistema": "life_safety",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_chiller",
+   "nombre": "Chillers / enfriadoras",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_crac",
+   "nombre": "CRAC / CRAH",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_liq",
+   "nombre": "Refrigeración líquida / direct-to-chip",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_inm",
+   "nombre": "Inmersión",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_torre",
+   "nombre": "Torres de refrigeración",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_free",
+   "nombre": "Free cooling / adiabático",
+   "cnae": "2825",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_cont",
+   "nombre": "Contención de pasillos",
+   "cnae": "2599",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "th_hvac",
+   "nombre": "Instalación HVAC",
+   "cnae": "4322",
+   "sistema": "termica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_fibra",
+   "nombre": "Fibra óptica / cable",
+   "cnae": "2731",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_carrier",
+   "nombre": "Operadores / carriers",
+   "cnae": "6110",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_dwdm",
+   "nombre": "DWDM / transporte óptico",
+   "cnae": "2630",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_mmr",
+   "nombre": "Conectividad / meet-me",
+   "cnae": "6190",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_tendido",
+   "nombre": "Instalación / tendido",
+   "cnae": "4222",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "op_ix",
+   "nombre": "Puntos neutros / IX",
+   "cnae": "6311",
+   "sistema": "optica",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dm_hyper",
+   "nombre": "Hiperscalers / cloud",
+   "cnae": "6311",
+   "sistema": "demanda",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dm_colo",
+   "nombre": "Colocation / retail",
+   "cnae": "6311",
+   "sistema": "demanda",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dm_ent",
+   "nombre": "Enterprise / on-prem",
+   "cnae": "6209",
+   "sistema": "demanda",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dm_ppa",
+   "nombre": "PPA / comercialización",
+   "cnae": "3514",
+   "sistema": "demanda",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "dm_ai",
+   "nombre": "IA / labs",
+   "cnae": "7219",
+   "sistema": "demanda",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "chip_dis",
+   "nombre": "Diseño / fabless",
+   "cnae": "2611",
+   "sistema": "chip",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "chip_ip",
+   "nombre": "IP / cores",
+   "cnae": "2611",
+   "sistema": "chip",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "chip_fot",
+   "nombre": "Fotónica integrada",
+   "cnae": "2611",
+   "sistema": "chip",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "chip_oblea",
+   "nombre": "Obleas / sustratos",
+   "cnae": "2013",
+   "sistema": "chip",
+   "dependencia_exterior": true
+  },
+  {
+   "id": "chip_fab",
+   "nombre": "Fab / foundry",
+   "cnae": "2611",
+   "sistema": "chip",
+   "dependencia_exterior": true
+  },
+  {
+   "id": "chip_lito",
+   "nombre": "Litografía / equipos",
+   "cnae": "2899",
+   "sistema": "chip",
+   "dependencia_exterior": true
+  },
+  {
+   "id": "chip_quim",
+   "nombre": "Químicos / gases",
+   "cnae": "2011",
+   "sistema": "chip",
+   "dependencia_exterior": false
+  },
+  {
+   "id": "chip_pkg",
+   "nombre": "Packaging / test",
+   "cnae": "2611",
+   "sistema": "chip",
+   "dependencia_exterior": true
+  },
+  {
+   "id": "chip_eda",
+   "nombre": "EDA / software",
+   "cnae": "6201",
+   "sistema": "chip",
+   "dependencia_exterior": true
+  }
+ ]
+}

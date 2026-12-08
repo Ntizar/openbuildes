@@ -1,0 +1,112 @@
+nombre,sistema,segmento,fuente,verificado,espanola,sede,nota
+ACS,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+Ferrovial,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+Acciona,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+Sacyr,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+FCC,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+OHLA,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+Elecnor,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,
+Cobra,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,grupo ACS
+Dragados,construccion,con_obra,curaduría (conocimiento público),false,true,Madrid,grupo ACS
+Sanjosé,construccion,con_obra,curaduría (conocimiento público),false,true,Pontevedra,
+Cementos Portland Valderrivas,construccion,con_cemento,curaduría (conocimiento público),false,true,Madrid,
+Cemex España,construccion,con_cemento,curaduría (conocimiento público),false,false,,"filial MX, plantas ES"
+Holcim España,construccion,con_cemento,curaduría (conocimiento público),false,false,,"filial CH, plantas ES"
+Heidelberg Materials España,construccion,con_cemento,curaduría (conocimiento público),false,false,,filial DE
+Acerinox,construccion,con_acero,curaduría (conocimiento público),false,true,Madrid,
+Celsa,construccion,con_acero,curaduría (conocimiento público),false,true,Barcelona,
+Megasa,construccion,con_acero,curaduría (conocimiento público),false,true,Galicia,
+Acería Compacta de Bizkaia,construccion,con_acero,curaduría (conocimiento público),false,true,Bizkaia,
+Ormazabal,red,red_trafo,curaduría (conocimiento público),false,true,Bizkaia,Velatia
+ZIV,red,red_switch,curaduría (conocimiento público),false,true,Bizkaia,
+Ingeteam,red,red_hvdc,curaduría (conocimiento público),false,true,Navarra,
+ABB España,red,red_trafo,curaduría (conocimiento público),false,false,,"filial, planta ES"
+Siemens España,red,red_switch,curaduría (conocimiento público),false,false,,filial
+Schneider Electric España,red,red_switch,curaduría (conocimiento público),false,false,,filial
+Salicru,electrico_dc,dc_ups,curaduría (conocimiento público),false,true,Barcelona,
+Eaton España,electrico_dc,dc_ups,curaduría (conocimiento público),false,false,,filial
+Himoinsa,electrico_dc,dc_gen,curaduría (conocimiento público),false,true,Murcia,
+Caterpillar España,electrico_dc,dc_gen,curaduría (conocimiento público),false,false,,filial
+Cummins España,electrico_dc,dc_gen,curaduría (conocimiento público),false,false,,filial
+Carrier España,termica,th_chiller,curaduría (conocimiento público),false,false,,filial
+Daikin España,termica,th_chiller,curaduría (conocimiento público),false,false,,filial
+Stulz,termica,th_crac,curaduría (conocimiento público),false,false,,DE
+HiRef,termica,th_crac,curaduría (conocimiento público),false,false,,IT
+Trane,termica,th_chiller,curaduría (conocimiento público),false,false,,US
+Intarcon,termica,th_free,curaduría (conocimiento público),false,true,Valencia,refrigeración
+Telefónica,optica,op_carrier,curaduría (conocimiento público),false,true,Madrid,
+Adamo,optica,op_carrier,curaduría (conocimiento público),false,true,Asturias,
+Avatel,optica,op_carrier,curaduría (conocimiento público),false,true,Málaga,
+Eurona,optica,op_carrier,curaduría (conocimiento público),false,true,Madrid,
+Altecom,optica,op_carrier,curaduría (conocimiento público),false,true,Barcelona,
+Ciena,optica,op_dwdm,curaduría (conocimiento público),false,false,,US
+Nokia,optica,op_dwdm,curaduría (conocimiento público),false,false,,FI
+Infinera,optica,op_dwdm,curaduría (conocimiento público),false,false,,US
+Prodiel,red,red_torres,curaduría (conocimiento público),false,true,Sevilla,
+T-Solar,red,red_torres,curaduría (conocimiento público),false,true,Madrid,
+Redeia,red,red_tso,curaduría (conocimiento público),false,true,Madrid,
+Iberdrola Distribución,red,red_dso,curaduría (conocimiento público),false,true,,
+Endesa Distribución,red,red_dso,curaduría (conocimiento público),false,true,,
+Naturgy Distribución,red,red_dso,curaduría (conocimiento público),false,true,,
+EDP Distribución,red,red_dso,curaduría (conocimiento público),false,false,,filial PT
+Iberdrola,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Endesa,generacion,gen_ipp,curaduría (conocimiento público),false,true,,"origen ES, grupo Enel"
+Naturgy,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+EDP España,generacion,gen_ipp,curaduría (conocimiento público),false,false,,filial PT
+Acciona Energía,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Repsol,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Capital Energy,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Forestalia,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Coxabengoa,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Grenergy,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Solaria,generacion,gen_ipp,curaduría (conocimiento público),false,true,,
+Dell España,racks,rack_srv,curaduría (conocimiento público),false,false,,US
+HPE,racks,rack_srv,curaduría (conocimiento público),false,false,,US
+Lenovo,racks,rack_srv,curaduría (conocimiento público),false,false,,CN
+Atos,racks,rack_srv,curaduría (conocimiento público),false,false,,FR
+Rittal España,racks,rack_bast,curaduría (conocimiento público),false,false,,DE
+Sener,racks,rack_int,curaduría (conocimiento público),false,true,,
+GTI,racks,rack_int,curaduría (conocimiento público),false,true,,
+Detnov,life_safety,ls_det,curaduría (conocimiento público),false,true,Valencia,
+Bosch Seguridad,life_safety,ls_det,curaduría (conocimiento público),false,false,,DE
+Honeywell,life_safety,ls_det,curaduría (conocimiento público),false,false,,US
+Tyco,life_safety,ls_ext,curaduría (conocimiento público),false,false,,US
+3M Novec,life_safety,ls_gas,curaduría (conocimiento público),false,false,,US
+Hikvision,life_safety,ls_cctv,curaduría (conocimiento público),false,false,,CN
+Axis,life_safety,ls_cctv,curaduría (conocimiento público),false,false,,SE
+Oracle,demanda,dm_hyper,curaduría (conocimiento público),false,false,,US
+IBM,demanda,dm_hyper,curaduría (conocimiento público),false,false,,US
+OVHcloud,demanda,dm_hyper,curaduría (conocimiento público),false,false,,FR
+Arsys,demanda,dm_hyper,curaduría (conocimiento público),false,true,La Rioja,
+Acens,demanda,dm_hyper,curaduría (conocimiento público),false,true,Madrid,
+TotalEnergies,demanda,dm_ppa,curaduría (conocimiento público),false,false,,FR
+Audax,demanda,dm_ppa,curaduría (conocimiento público),false,true,,
+Holaluz,demanda,dm_ppa,curaduría (conocimiento público),false,true,,
+Octopus Energy España,demanda,dm_ppa,curaduría (conocimiento público),false,false,,UK
+Factor Energia,demanda,dm_ppa,curaduría (conocimiento público),false,true,,
+BSC,demanda,dm_ai,curaduría (conocimiento público),false,true,Barcelona,centro público
+Gradiant,demanda,dm_ai,curaduría (conocimiento público),false,true,Galicia,
+Vicomtech,demanda,dm_ai,curaduría (conocimiento público),false,true,,
+Air Liquide España,chip,chip_quim,curaduría (conocimiento público),false,false,,FR
+Abelló Linde,chip,chip_quim,curaduría (conocimiento público),false,false,,DE/UK
+Praxair,chip,chip_quim,curaduría (conocimiento público),false,false,,US
+Diamond Foundry,chip,chip_oblea,curaduría (conocimiento público),false,false,Trujillo/Zaragoza,"US, planta en ES"
+Siltronic,chip,chip_oblea,curaduría (conocimiento público),false,false,,DE
+SUMCO,chip,chip_oblea,curaduría (conocimiento público),false,false,,JP
+TSMC,chip,chip_fab,curaduría (conocimiento público),false,false,,TW
+Intel,chip,chip_fab,curaduría (conocimiento público),false,false,,US
+Samsung,chip,chip_fab,curaduría (conocimiento público),false,false,,KR
+GlobalFoundries,chip,chip_fab,curaduría (conocimiento público),false,false,,US
+ASML,chip,chip_lito,curaduría (conocimiento público),false,false,,NL
+Canon,chip,chip_lito,curaduría (conocimiento público),false,false,,JP
+Nikon,chip,chip_lito,curaduría (conocimiento público),false,false,,JP
+Synopsys,chip,chip_eda,curaduría (conocimiento público),false,false,,US
+Cadence,chip,chip_eda,curaduría (conocimiento público),false,false,,US
+Siemens EDA,chip,chip_eda,curaduría (conocimiento público),false,false,,DE
+ASE,chip,chip_pkg,curaduría (conocimiento público),false,false,,TW
+Amkor,chip,chip_pkg,curaduría (conocimiento público),false,false,,US
+AT&S,chip,chip_pkg,curaduría (conocimiento público),false,false,,AT
+NVIDIA,racks,rack_gpu,curaduría (conocimiento público),false,false,,US
+AMD,racks,rack_gpu,curaduría (conocimiento público),false,false,,US
+Arm,chip,chip_ip,curaduría (conocimiento público),false,false,,UK
+SiFive,chip,chip_ip,curaduría (conocimiento público),false,false,,US
